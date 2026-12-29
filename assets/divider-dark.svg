@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none">
+  <defs>
+    <linearGradient id="div-line-dark" x1="20" y1="14" x2="880" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26324d" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#26324d" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ff7eb6" stop-opacity="0.7"/>
+      <stop offset="80%" stop-color="#26324d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#26324d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-beam-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7eb6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff7eb6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip-dark">
+      <rect x="20" y="11" width="860" height="6"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    @keyframes scanBeam {
+      0% { transform: translateX(-180px); }
+      100% { transform: translateX(920px); }
+    }
+    @keyframes slowSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .scan-beam { animation: scanBeam 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .sakura-spin { transform-origin: 450px 14px; animation: slowSpin 18s linear infinite; }
+  ]]></style>
+  <line x1="20" y1="14" x2="880" y2="14" stroke="url(#div-line-dark)" stroke-width="1.2"/>
+  <g clip-path="url(#div-clip-dark)">
+    <rect class="scan-beam" x="0" y="13" width="180" height="2" rx="1" fill="url(#div-beam-dark)"/>
+  </g>
+  <!-- Centered 5-petal Sakura Emblem -->
+  <circle cx="450" cy="14" r="11" fill="#0b0f1a" stroke="#26324d" stroke-width="1"/>
+  <g class="sakura-spin">
+    <path d="M450,7.5 C451.8,8 452.5,10.5 450,13 C447.5,10.5 448.2,8 450,7.5 Z" fill="#ff7eb6"/>
+    <path d="M450,7.5 C451.8,8 452.5,10.5 450,13 C447.5,10.5 448.2,8 450,7.5 Z" fill="#ff7eb6" transform="rotate(72 450 14)"/>
+    <path d="M450,7.5 C451.8,8 452.5,10.5 450,13 C447.5,10.5 448.2,8 450,7.5 Z" fill="#ff7eb6" transform="rotate(144 450 14)"/>
+    <path d="M450,7.5 C451.8,8 452.5,10.5 450,13 C447.5,10.5 448.2,8 450,7.5 Z" fill="#ff7eb6" transform="rotate(216 450 14)"/>
+    <path d="M450,7.5 C451.8,8 452.5,10.5 450,13 C447.5,10.5 448.2,8 450,7.5 Z" fill="#ff7eb6" transform="rotate(288 450 14)"/>
+    <circle cx="450" cy="14" r="1.6" fill="#38bdf8"/>
+  </g>
+</svg>

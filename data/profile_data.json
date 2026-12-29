@@ -1,0 +1,132 @@
+{
+  "public_repos": 24,
+  "followers": 1,
+  "following": 1,
+  "stars": 16,
+  "forks": 0,
+  "top_langs": [
+    {
+      "name": "Python",
+      "pct": 25.5,
+      "color": "#38bdf8"
+    },
+    {
+      "name": "HTML",
+      "pct": 23.3,
+      "color": "#fb7185"
+    },
+    {
+      "name": "TypeScript",
+      "pct": 19.3,
+      "color": "#818cf8"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 16.6,
+      "color": "#fbbf24"
+    },
+    {
+      "name": "Java",
+      "pct": 5.8,
+      "color": "#fb923c"
+    }
+  ],
+  "contributions_year": 110,
+  "active_days": 13,
+  "peak_day_count": 44,
+  "current_streak": 1,
+  "longest_streak_year": 3,
+  "monthly_series": [
+    {
+      "month": "2026-01",
+      "label": "01月",
+      "count": 23
+    },
+    {
+      "month": "2026-02",
+      "label": "02月",
+      "count": 0
+    },
+    {
+      "month": "2026-03",
+      "label": "03月",
+      "count": 0
+    },
+    {
+      "month": "2026-04",
+      "label": "04月",
+      "count": 0
+    },
+    {
+      "month": "2026-05",
+      "label": "05月",
+      "count": 15
+    },
+    {
+      "month": "2026-06",
+      "label": "06月",
+      "count": 0
+    },
+    {
+      "month": "2026-07",
+      "label": "07月",
+      "count": 0
+    },
+    {
+      "month": "2026-08",
+      "label": "08月",
+      "count": 0
+    },
+    {
+      "month": "2026-09",
+      "label": "09月",
+      "count": 0
+    },
+    {
+      "month": "2026-10",
+      "label": "10月",
+      "count": 59
+    },
+    {
+      "month": "2026-11",
+      "label": "11月",
+      "count": 0
+    },
+    {
+      "month": "2026-12",
+      "label": "12月",
+      "count": 13
+    }
+  ],
+  "csdn": {
+    "views": 55660,
+    "original": 100,
+    "fans": 409,
+    "following": 123,
+    "user": "Sakura_j_h_",
+    "source": "https://blog.csdn.net/Sakura_j_h_"
+  },
+  "blog_posts": [
+    {
+      "title": "Skills over MCP 实战：给 MCP Server 加载 SKILL.md",
+      "link": "https://www.sakura.work.gd/2026/12/17/skills-over-mcp-fastapi-server.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "CVE-2026-59414 排查：Actuator 路径多一个末尾斜杠导致授权绕过",
+      "link": "https://www.sakura.work.gd/2026/12/15/cve-2026-59414-actuator-trailing-slash-auth-bypass.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "GD32H727 发布后，振动节点还要不要上 STM32H7：TCM 与量产取舍",
+      "link": "https://www.sakura.work.gd/2026/12/14/gd32h727-vibration-node-tcm-tradeoff.html",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Vite 开发服务器 RCE 漏洞 CVE-2026-140097 加固实录",
+      "link": "https://www.sakura.work.gd/2026/12/13/vite-cve-2026-140097-dev-server-hardening.html",
+      "date": "2026-12-13"
+    }
+  ],
+  "updated_date": "2026-12-29"
+}

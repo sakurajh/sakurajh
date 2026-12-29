@@ -1,0 +1,43 @@
+name: Update Dynamic Profile Assets
+
+# 每日自动刷新：CSDN 统计 + GitHub 实时驾驶舱 SVG + 独立博客最新文章
+on:
+  schedule:
+    - cron: "15 2 * * *" # UTC 02:15 = 北京时间 10:15
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh CSDN stats (best-effort)
+        continue-on-error: true
+        run: python scripts/csdn_stats.py
+
+      - name: Build animated Sakura Aurora SVGs & sync blog feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build_profile_assets.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain assets data csdn.json README.md)" ]; then
+            git add assets data csdn.json README.md
+            git commit -m "chore: refresh dynamic profile SVGs & stats $(date +%F) [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No changes to commit."
+          fi
