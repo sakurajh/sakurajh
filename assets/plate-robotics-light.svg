@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="216" viewBox="0 0 442 216" fill="none">
+  <defs>
+    <clipPath id="pl-clip-robotics-light"><rect x="1" y="1" width="440" height="214" rx="12"/></clipPath>
+    <linearGradient id="pl-bg-robotics-light" x1="0" y1="0" x2="442" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcfbf8"/>
+      <stop offset="100%" stop-color="#f5f2ea"/>
+    </linearGradient>
+    <radialGradient id="pl-aura-robotics-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9e7b3c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#9e7b3c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pl-grid-robotics-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20,0 L0,0 0,20" stroke="#ebe6da" stroke-width="0.6" fill="none"/>
+    </pattern>
+  </defs>
+  <style><![CDATA[
+    .serif { font-family: 'Georgia', 'Didot', 'Bodoni MT', 'Songti SC', 'STSong', 'Times New Roman', serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes cadBeat { 0%,100%{opacity:0.4;} 50%{opacity:1;} }
+    .cad-beat { animation: cadBeat 2.8s ease-in-out infinite; }
+    
+      @keyframes cadBase { 0%,100%{transform:rotate(-7deg);} 50%{transform:rotate(9deg);} }
+      @keyframes cadElbow { 0%,100%{transform:rotate(11deg);} 50%{transform:rotate(-15deg);} }
+      @keyframes cadWrist { 0%,100%{transform:rotate(-9deg);} 50%{transform:rotate(13deg);} }
+      .cad-base { transform-origin: 68px 114px; animation: cadBase 5.6s ease-in-out infinite; }
+      .cad-elbow { transform-origin: 42px 66px; animation: cadElbow 5.6s ease-in-out infinite; }
+      .cad-wrist { transform-origin: 100px 38px; animation: cadWrist 4.2s ease-in-out infinite; }
+    
+  ]]></style>
+
+  <g clip-path="url(#pl-clip-robotics-light)">
+    <rect x="0" y="0" width="442" height="216" fill="url(#pl-bg-robotics-light)"/>
+    <!-- Precision CAD Drafting Grid on Right Artwork Bay -->
+    <rect x="278" y="0" width="164" height="216" fill="url(#pl-grid-robotics-light)" opacity="0.85"/>
+    <line x1="278" y1="16" x2="278" y2="200" stroke="#e8e2d6" stroke-width="1"/>
+    <circle cx="360" cy="114" r="90" fill="url(#pl-aura-robotics-light)"/>
+
+    <!-- Top Golden Accent Bar & Corner Registration Marks -->
+    <rect x="24" y="1" width="72" height="2.2" fill="#9e7b3c"/>
+    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#c9b386" stroke-width="1.2" fill="none" opacity="0.72"/>
+
+    <!-- Header Index & Status -->
+    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#9e7b3c">PLATE I · 3D ROBOTICS</text>
+    <rect x="351.8" y="19" width="66.2" height="20" rx="4" fill="#9e7b3c" fill-opacity="0.12" stroke="#c9b386" stroke-width="0.9"/>
+    <text x="384.9" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#9e7b3c">LIVE 3D ↗</text>
+
+    <!-- Editorial Title & Copy -->
+    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#161614">六轴机械臂 &amp; 数字孪生</text>
+    <line x1="24" y1="84" x2="110" y2="84" stroke="#c9b386" stroke-width="0.9" opacity="0.7"/>
+    <text x="24" y="109" class="sans" font-size="12.2" fill="#393834">离线单文件 Three.js 3D 结构演示台</text>
+    <text x="24" y="130" class="sans" font-size="12.0" fill="#636058">关节运动学驱动 · 爆炸分层 · 实时三轴剖面</text>
+
+    <!-- Spec Tags -->
+    <rect x="24.0" y="172" width="62.5" height="21" rx="4" fill="#fbfaf7" stroke="#dfd9cc" stroke-width="0.9"/><text x="55.2" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#393834">Three.js</text>
+    <rect x="93.5" y="172" width="50.9" height="21" rx="4" fill="#fbfaf7" stroke="#dfd9cc" stroke-width="0.9"/><text x="119.0" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#393834">WebGL</text>
+    <rect x="151.4" y="172" width="62.7" height="21" rx="4" fill="#fbfaf7" stroke="#dfd9cc" stroke-width="0.9"/><text x="182.8" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#393834">AERO-6X</text>
+
+    <!-- Right-Side Animated Precision CAD Technical Drawing -->
+    <g transform="translate(288, 46)">
+      
+      <!-- Base Calibration Datum -->
+      <ellipse cx="68" cy="126" rx="50" ry="12" stroke="#c9b386" stroke-width="1" stroke-dasharray="4 3"/>
+      <ellipse cx="68" cy="126" rx="30" ry="7" stroke="#9e7b3c" stroke-width="1" fill="#9e7b3c" fill-opacity="0.08"/>
+      <rect x="52" y="114" width="32" height="12" rx="2" fill="#fbfaf7" stroke="#9e7b3c" stroke-width="1.3"/>
+      <!-- Angular Datum Arc -->
+      <path d="M52,96 A24,24 0 0 1 82,92" stroke="#4c5664" stroke-width="0.9" stroke-dasharray="2 2"/>
+      <text x="86" y="96" class="mono" font-size="7.8" fill="#8b877d">θ₁</text>
+      <!-- Articulated Lower Link -->
+      <g class="cad-base">
+        <line x1="68" y1="114" x2="42" y2="66" stroke="#9e7b3c" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="68" y1="114" x2="42" y2="66" stroke="#fbfaf7" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="68" cy="114" r="6.5" fill="#fbfaf7" stroke="#9e7b3c" stroke-width="1.8"/>
+        <circle cx="68" cy="114" r="2.2" fill="#c7a461"/>
+        <!-- Upper Forearm -->
+        <g class="cad-elbow">
+          <line x1="42" y1="66" x2="100" y2="38" stroke="#4c5664" stroke-width="4.4" stroke-linecap="round"/>
+          <line x1="42" y1="66" x2="100" y2="38" stroke="#fbfaf7" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="42" cy="66" r="6" fill="#fbfaf7" stroke="#4c5664" stroke-width="1.7"/>
+          <circle cx="42" cy="66" r="2" fill="#9e7b3c"/>
+          <!-- Wrist & Precision Reticle -->
+          <g class="cad-wrist">
+            <line x1="100" y1="38" x2="114" y2="54" stroke="#9e7b3c" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="100" cy="38" r="4.5" fill="#fbfaf7" stroke="#9e7b3c" stroke-width="1.5"/>
+            <circle cx="116" cy="57" r="9" stroke="#9e7b3c" stroke-width="0.9" stroke-dasharray="2 2" class="cad-beat"/>
+            <circle cx="116" cy="57" r="2.6" fill="#c7a461"/>
+          </g>
+        </g>
+      </g>
+      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#8b877d">6-DOF KINEMATICS</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#dfd9cc" stroke-width="1.1"/>
+</svg>
