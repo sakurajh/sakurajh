@@ -2,14 +2,14 @@
   <defs>
     <clipPath id="ft-clip-light"><rect x="1" y="1" width="898" height="110" rx="12"/></clipPath>
     <linearGradient id="ft-bg-light" x1="0" y1="0" x2="900" y2="112" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fbfaf7"/>
-      <stop offset="50%" stop-color="#f3f0e9"/>
-      <stop offset="100%" stop-color="#f7f5ef"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
     </linearGradient>
     <linearGradient id="ft-gold-light" x1="250" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#9e7b3c"/>
-      <stop offset="50%" stop-color="#c7a461"/>
-      <stop offset="100%" stop-color="#9e7b3c"/>
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
   </defs>
   <style><![CDATA[
@@ -23,13 +23,13 @@
   <g clip-path="url(#ft-clip-light)">
     <rect x="0" y="0" width="900" height="112" fill="url(#ft-bg-light)"/>
     <!-- Slow Rotating Celestial Horizon Arcs -->
-    <circle class="ft-arc-a" cx="450" cy="320" r="286" stroke="#c9b386" stroke-width="1" stroke-dasharray="28 14 6 14" opacity="0.55"/>
-    <circle class="ft-arc-b" cx="450" cy="320" r="256" stroke="#9e7b3c" stroke-width="0.9" stroke-dasharray="16 20" opacity="0.38"/>
-    <path d="M14.0,21.0 V14.0 H21.0 M879.0,14.0 H886.0 V21.0 M886.0,91.0 V98.0 H879.0 M21.0,98.0 H14.0 V91.0" stroke="#c9b386" stroke-width="1.2" fill="none" opacity="0.72"/>
+    <circle class="ft-arc-a" cx="450" cy="320" r="286" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="28 14 6 14" opacity="0.55"/>
+    <circle class="ft-arc-b" cx="450" cy="320" r="256" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="16 20" opacity="0.38"/>
+    <path d="M14.0,21.0 V14.0 H21.0 M879.0,14.0 H886.0 V21.0 M886.0,91.0 V98.0 H879.0 M21.0,98.0 H14.0 V91.0" stroke="#cbd5e1" stroke-width="1.2" fill="none" opacity="0.72"/>
 
-    <text x="450" y="48" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" letter-spacing="3.2" fill="url(#ft-gold-light)">KEEP CODING  ·  KEEP CURIOUS</text>
-    <text x="450" y="76" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.0" fill="#636058">sakurajh.xyz   ·   sakura.work.gd   ·   1853525104@qq.com</text>
-    <text x="450" y="95" text-anchor="middle" class="mono" font-size="8.8" letter-spacing="1.4" fill="#8b877d">AUTO-REFRESHED DAILY VIA GITHUB ACTIONS</text>
+    <text x="450" y="48" text-anchor="middle" class="sans" font-size="17.5" font-weight="700" letter-spacing="3.8" fill="url(#ft-gold-light)">KEEP CODING  ·  KEEP CURIOUS</text>
+    <text x="450" y="76" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.0" fill="#64748b">sakurajh.xyz   ·   sakura.work.gd   ·   1853525104@qq.com</text>
+    <text x="450" y="95" text-anchor="middle" class="mono" font-size="8.8" letter-spacing="1.4" fill="#94a3b8">AUTO-REFRESHED DAILY VIA GITHUB ACTIONS</text>
   </g>
-  <rect x="1" y="1" width="898" height="110" rx="12" stroke="#dfd9cc" stroke-width="1.1"/>
+  <rect x="1" y="1" width="898" height="110" rx="12" stroke="#e2e8f0" stroke-width="1.1"/>
 </svg>

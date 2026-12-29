@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none">
   <defs>
     <linearGradient id="dv-l-light" x1="20" y1="12" x2="880" y2="12" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#dfd9cc" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#c9b386" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#9e7b3c" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#c9b386" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#dfd9cc" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#cbd5e1" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#cbd5e1" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="dv-b-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#9e7b3c" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#c7a461" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#9e7b3c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="dv-c-light"><rect x="20" y="9" width="860" height="6"/></clipPath>
   </defs>
@@ -22,6 +22,6 @@
   <g clip-path="url(#dv-c-light)">
     <rect class="dv-scan" x="0" y="11.2" width="160" height="1.6" fill="url(#dv-b-light)"/>
   </g>
-  <polygon points="450,5.5 456.5,12 450,18.5 443.5,12" fill="#ffffff" stroke="#9e7b3c" stroke-width="1.2"/>
-  <circle cx="450" cy="12" r="1.8" fill="#c7a461"/>
+  <polygon points="450,5.5 456.5,12 450,18.5 443.5,12" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="450" cy="12" r="1.8" fill="#60a5fa"/>
 </svg>

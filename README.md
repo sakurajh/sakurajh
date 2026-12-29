@@ -129,7 +129,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sakurajh&hide_border=true&locale=zh_Hans&card_width=560&background=090B10&ring=D9B97E&fire=D9B97E&currStreakNum=F4F2EC&sideNums=F4F2EC&currStreakLabel=D9B97E&sideLabels=9297A1&dates=636A75&stroke=262C38" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=sakurajh&hide_border=true&locale=zh_Hans&card_width=560&background=0C1017&ring=60A5FA&fire=60A5FA&currStreakNum=F4F7FB&sideNums=F4F7FB&currStreakLabel=60A5FA&sideLabels=8B97A8&dates=5F6B7D&stroke=232C3B" alt="GitHub Streak" />
 </div>
 
 <p align="center">

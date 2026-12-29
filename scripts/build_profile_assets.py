@@ -248,51 +248,51 @@ def palette(mode: str) -> Dict[str, Any]:
     if mode == "dark":
         return {
             "page": "#0d1117",
-            "bg0": "#090b10",
-            "bg1": "#11151d",
-            "bg2": "#0d1017",
-            "card": "#0e1219",
-            "card_hi": "#141923",
-            "border": "#262c38",
-            "border_gold": "#6c5938",
-            "rule": "#1d222d",
-            "grid": "#1a202c",
-            "ink": "#f4f2ec",
-            "ink_mid": "#c9c6be",
-            "ink_sub": "#9297a1",
-            "ink_dim": "#636a75",
-            "gold": "#d9b97e",
-            "gold_hi": "#f3dfba",
-            "gold_deep": "#8f7240",
-            "silver": "#b9c4d4",
-            "steel": "#7c98be",
-            "emerald": "#76b898",
-            "sheen": "#fff5dc",
-            "dial_colors": ["#e6c88e", "#b9c4d4", "#8ea7c7", "#a68551", "#6c7685"],
+            "bg0": "#0c1017",
+            "bg1": "#111722",
+            "bg2": "#0e131b",
+            "card": "#0f141d",
+            "card_hi": "#141b27",
+            "border": "#232c3b",
+            "border_gold": "#3b4e6b",
+            "rule": "#1b2330",
+            "grid": "#171f2c",
+            "ink": "#f4f7fb",
+            "ink_mid": "#cbd5e1",
+            "ink_sub": "#8b97a8",
+            "ink_dim": "#5f6b7d",
+            "gold": "#60a5fa",       # Crisp glacier blue accent
+            "gold_hi": "#bfdbfe",    # Luminous ice silver-blue highlight
+            "gold_deep": "#3b6ea8",  # Restrained architectural steel blue
+            "silver": "#cbd5e1",
+            "steel": "#94a3b8",
+            "emerald": "#5eead4",
+            "sheen": "#ffffff",
+            "dial_colors": ["#60a5fa", "#e2e8f0", "#93c5fd", "#64748b", "#3b82f6"],
         }
     return {
         "page": "#ffffff",
-        "bg0": "#fbfaf7",
-        "bg1": "#f3f0e9",
-        "bg2": "#f7f5ef",
-        "card": "#fcfbf8",
-        "card_hi": "#f5f2ea",
-        "border": "#dfd9cc",
-        "border_gold": "#c9b386",
-        "rule": "#e8e2d6",
-        "grid": "#ebe6da",
-        "ink": "#161614",
-        "ink_mid": "#393834",
-        "ink_sub": "#636058",
-        "ink_dim": "#8b877d",
-        "gold": "#9e7b3c",
-        "gold_hi": "#c7a461",
-        "gold_deep": "#6b5020",
-        "silver": "#4c5664",
-        "steel": "#47668e",
-        "emerald": "#38785a",
+        "bg0": "#ffffff",
+        "bg1": "#f8fafc",
+        "bg2": "#f8fafc",
+        "card": "#ffffff",
+        "card_hi": "#f8fafc",
+        "border": "#e2e8f0",
+        "border_gold": "#cbd5e1",
+        "rule": "#eef2f6",
+        "grid": "#f1f5f9",
+        "ink": "#0f172a",
+        "ink_mid": "#334155",
+        "ink_sub": "#64748b",
+        "ink_dim": "#94a3b8",
+        "gold": "#2563eb",       # Crisp Swiss cobalt accent
+        "gold_hi": "#60a5fa",
+        "gold_deep": "#94a3b8",
+        "silver": "#334155",
+        "steel": "#64748b",
+        "emerald": "#0d9488",
         "sheen": "#ffffff",
-        "dial_colors": ["#a6823e", "#3b434f", "#5b799e", "#c9ab72", "#8e96a1"],
+        "dial_colors": ["#2563eb", "#0f172a", "#60a5fa", "#64748b", "#cbd5e1"],
     }
 
 
@@ -344,14 +344,14 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
       <stop offset="58%" stop-color="{p['bg1']}"/>
       <stop offset="100%" stop-color="{p['bg2']}"/>
     </linearGradient>
-    <!-- Brushed Champagne Gold Metallic Shimmer Text Gradient -->
+    <!-- Clean Platinum-to-Ice-Blue Minimalist Title Gradient -->
     <linearGradient id="gold-metal-{mode}" x1="48" y1="90" x2="460" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="{p['gold']}"/>
-      <stop offset="35%" stop-color="{p['gold_hi']}">
-        <animate attributeName="offset" values="0.08;0.82;0.08" dur="7.5s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="{p['ink']}"/>
+      <stop offset="40%" stop-color="{p['gold']}">
+        <animate attributeName="offset" values="0.15;0.85;0.15" dur="8.5s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="70%" stop-color="{p['gold']}"/>
-      <stop offset="100%" stop-color="{p['gold_deep']}"/>
+      <stop offset="75%" stop-color="{p['ink']}"/>
+      <stop offset="100%" stop-color="{p['silver']}"/>
     </linearGradient>
     <linearGradient id="gold-rule-{mode}" x1="48" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{p['gold']}" stop-opacity="0.95"/>
@@ -468,8 +468,8 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
     <circle class="beat" cx="54" cy="52" r="3" fill="{p['gold']}"/>
     <text x="67" y="56" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="{p['gold']}">ENGINEERING  &amp;  DIGITAL  SYSTEMS</text>
 
-    <!-- Monumental Brushed-Gold Display Wordmark -->
-    <text x="48" y="132" class="serif" font-size="56" font-weight="700" letter-spacing="1.5" fill="url(#gold-metal-{mode})">SAKURAJH</text>
+    <!-- Clean Modern Architectural Wordmark -->
+    <text x="48" y="132" class="sans" font-size="56" font-weight="800" letter-spacing="2.2" fill="url(#gold-metal-{mode})">SAKURAJH</text>
 
     <!-- Engraved CN Signature + Hairline Divider -->
     <text x="50" y="168" class="sans" font-size="20" font-weight="600" letter-spacing="1.2" fill="{p['ink']}">小赵</text>
@@ -1151,9 +1151,9 @@ def build_footer_svg(mode: str) -> str:
       <stop offset="100%" stop-color="{p['bg2']}"/>
     </linearGradient>
     <linearGradient id="ft-gold-{mode}" x1="250" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="{p['gold']}"/>
-      <stop offset="50%" stop-color="{p['gold_hi']}"/>
-      <stop offset="100%" stop-color="{p['gold']}"/>
+      <stop offset="0%" stop-color="{p['ink']}"/>
+      <stop offset="50%" stop-color="{p['gold']}"/>
+      <stop offset="100%" stop-color="{p['ink']}"/>
     </linearGradient>
   </defs>
   <style><![CDATA[
@@ -1171,7 +1171,7 @@ def build_footer_svg(mode: str) -> str:
     <circle class="ft-arc-b" cx="450" cy="320" r="256" stroke="{p['gold']}" stroke-width="0.9" stroke-dasharray="16 20" opacity="0.38"/>
     {corner_marks(14, 14, 872, 84, p['border_gold'], 7)}
 
-    <text x="450" y="48" text-anchor="middle" class="serif" font-size="18.5" font-weight="700" letter-spacing="3.2" fill="url(#ft-gold-{mode})">KEEP CODING  ·  KEEP CURIOUS</text>
+    <text x="450" y="48" text-anchor="middle" class="sans" font-size="17.5" font-weight="700" letter-spacing="3.8" fill="url(#ft-gold-{mode})">KEEP CODING  ·  KEEP CURIOUS</text>
     <text x="450" y="76" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.0" fill="{p['ink_sub']}">sakurajh.xyz   ·   sakura.work.gd   ·   1853525104@qq.com</text>
     <text x="450" y="95" text-anchor="middle" class="mono" font-size="8.8" letter-spacing="1.4" fill="{p['ink_dim']}">AUTO-REFRESHED DAILY VIA GITHUB ACTIONS</text>
   </g>

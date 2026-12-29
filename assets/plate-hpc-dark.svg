@@ -2,15 +2,15 @@
   <defs>
     <clipPath id="pl-clip-hpc-dark"><rect x="1" y="1" width="440" height="214" rx="12"/></clipPath>
     <linearGradient id="pl-bg-hpc-dark" x1="0" y1="0" x2="442" y2="216" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0e1219"/>
-      <stop offset="100%" stop-color="#141923"/>
+      <stop offset="0%" stop-color="#0f141d"/>
+      <stop offset="100%" stop-color="#141b27"/>
     </linearGradient>
     <radialGradient id="pl-aura-hpc-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#d9b97e" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#d9b97e" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
     </radialGradient>
     <pattern id="pl-grid-hpc-dark" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20,0 L0,0 0,20" stroke="#1a202c" stroke-width="0.6" fill="none"/>
+      <path d="M20,0 L0,0 0,20" stroke="#171f2c" stroke-width="0.6" fill="none"/>
     </pattern>
   </defs>
   <style><![CDATA[
@@ -26,58 +26,58 @@
     <rect x="0" y="0" width="442" height="216" fill="url(#pl-bg-hpc-dark)"/>
     <!-- Precision CAD Drafting Grid on Right Artwork Bay -->
     <rect x="278" y="0" width="164" height="216" fill="url(#pl-grid-hpc-dark)" opacity="0.85"/>
-    <line x1="278" y1="16" x2="278" y2="200" stroke="#1d222d" stroke-width="1"/>
+    <line x1="278" y1="16" x2="278" y2="200" stroke="#1b2330" stroke-width="1"/>
     <circle cx="360" cy="114" r="90" fill="url(#pl-aura-hpc-dark)"/>
 
     <!-- Top Golden Accent Bar & Corner Registration Marks -->
-    <rect x="24" y="1" width="72" height="2.2" fill="#d9b97e"/>
-    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#6c5938" stroke-width="1.2" fill="none" opacity="0.72"/>
+    <rect x="24" y="1" width="72" height="2.2" fill="#60a5fa"/>
+    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#3b4e6b" stroke-width="1.2" fill="none" opacity="0.72"/>
 
     <!-- Header Index & Status -->
-    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#d9b97e">PLATE II · HPC &amp; MD</text>
-    <rect x="322.6" y="19" width="95.4" height="20" rx="4" fill="#d9b97e" fill-opacity="0.12" stroke="#6c5938" stroke-width="0.9"/>
-    <text x="370.3" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#d9b97e">PYTHON · WSL2</text>
+    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#60a5fa">PLATE II · HPC &amp; MD</text>
+    <rect x="322.6" y="19" width="95.4" height="20" rx="4" fill="#60a5fa" fill-opacity="0.12" stroke="#3b4e6b" stroke-width="0.9"/>
+    <text x="370.3" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#60a5fa">PYTHON · WSL2</text>
 
     <!-- Editorial Title & Copy -->
-    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#f4f2ec">分子动力学 &amp; 超算助手</text>
-    <line x1="24" y1="84" x2="110" y2="84" stroke="#6c5938" stroke-width="0.9" opacity="0.7"/>
-    <text x="24" y="109" class="sans" font-size="12.2" fill="#c9c6be">CHARMM-GUI → GROMACS 全流程自动化</text>
-    <text x="24" y="130" class="sans" font-size="12.0" fill="#9297a1">西电超算 JSUB 图形化一键作业脚本生成</text>
+    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#f4f7fb">分子动力学 &amp; 超算助手</text>
+    <line x1="24" y1="84" x2="110" y2="84" stroke="#3b4e6b" stroke-width="0.9" opacity="0.7"/>
+    <text x="24" y="109" class="sans" font-size="12.2" fill="#cbd5e1">CHARMM-GUI → GROMACS 全流程自动化</text>
+    <text x="24" y="130" class="sans" font-size="12.0" fill="#8b97a8">西电超算 JSUB 图形化一键作业脚本生成</text>
 
     <!-- Spec Tags -->
-    <rect x="24.0" y="172" width="53.1" height="21" rx="4" fill="#090b10" stroke="#262c38" stroke-width="0.9"/><text x="50.5" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#c9c6be">Python</text>
-    <rect x="84.1" y="172" width="66.2" height="21" rx="4" fill="#090b10" stroke="#262c38" stroke-width="0.9"/><text x="117.2" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#c9c6be">GROMACS</text>
-    <rect x="157.3" y="172" width="48.0" height="21" rx="4" fill="#090b10" stroke="#262c38" stroke-width="0.9"/><text x="181.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#c9c6be">JSUB</text>
+    <rect x="24.0" y="172" width="53.1" height="21" rx="4" fill="#0c1017" stroke="#232c3b" stroke-width="0.9"/><text x="50.5" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#cbd5e1">Python</text>
+    <rect x="84.1" y="172" width="66.2" height="21" rx="4" fill="#0c1017" stroke="#232c3b" stroke-width="0.9"/><text x="117.2" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#cbd5e1">GROMACS</text>
+    <rect x="157.3" y="172" width="48.0" height="21" rx="4" fill="#0c1017" stroke="#232c3b" stroke-width="0.9"/><text x="181.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#cbd5e1">JSUB</text>
 
     <!-- Right-Side Animated Precision CAD Technical Drawing -->
     <g transform="translate(288, 46)">
       
       <g transform="translate(68, 60)">
-        <ellipse rx="46" ry="17" stroke="#d9b97e" stroke-opacity="0.78" stroke-width="1.2" transform="rotate(-24)"/>
-        <ellipse rx="46" ry="17" stroke="#b9c4d4" stroke-opacity="0.62" stroke-width="1.1" transform="rotate(34)"/>
-        <ellipse rx="46" ry="17" stroke="#7c98be" stroke-opacity="0.55" stroke-width="1.0" transform="rotate(88)"/>
-        <circle r="10" fill="#d9b97e" opacity="0.16" class="cad-beat"/>
-        <circle r="4.6" fill="#f3dfba"/>
+        <ellipse rx="46" ry="17" stroke="#60a5fa" stroke-opacity="0.78" stroke-width="1.2" transform="rotate(-24)"/>
+        <ellipse rx="46" ry="17" stroke="#cbd5e1" stroke-opacity="0.62" stroke-width="1.1" transform="rotate(34)"/>
+        <ellipse rx="46" ry="17" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.0" transform="rotate(88)"/>
+        <circle r="10" fill="#60a5fa" opacity="0.16" class="cad-beat"/>
+        <circle r="4.6" fill="#bfdbfe"/>
         <g transform="rotate(-24)">
-          <circle r="3.4" fill="#f3dfba">
+          <circle r="3.4" fill="#bfdbfe">
             <animateMotion dur="4.8s" repeatCount="indefinite" path="M-46,0 A46,17 0 1,0 46,0 A46,17 0 1,0 -46,0"/>
           </circle>
         </g>
         <g transform="rotate(34)">
-          <circle r="3.0" fill="#b9c4d4">
+          <circle r="3.0" fill="#cbd5e1">
             <animateMotion dur="5.8s" repeatCount="indefinite" path="M46,0 A46,17 0 1,0 -46,0 A46,17 0 1,0 46,0"/>
           </circle>
         </g>
       </g>
       <!-- Precision Cluster Chassis Readout -->
-      <rect x="20" y="116" width="96" height="18" rx="3" fill="#090b10" stroke="#6c5938" stroke-width="0.9"/>
-      <circle cx="31" cy="125" r="2.4" fill="#76b898" class="cad-beat"/>
-      <circle cx="41" cy="125" r="2.4" fill="#d9b97e" class="cad-beat" style="animation-delay:0.6s;"/>
-      <circle cx="51" cy="125" r="2.4" fill="#b9c4d4" class="cad-beat" style="animation-delay:1.2s;"/>
-      <text x="108" y="128" text-anchor="end" class="mono" font-size="8.0" fill="#9297a1">JSUB · GPU</text>
-      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#636a75">MD · HPC PIPELINE</text>
+      <rect x="20" y="116" width="96" height="18" rx="3" fill="#0c1017" stroke="#3b4e6b" stroke-width="0.9"/>
+      <circle cx="31" cy="125" r="2.4" fill="#5eead4" class="cad-beat"/>
+      <circle cx="41" cy="125" r="2.4" fill="#60a5fa" class="cad-beat" style="animation-delay:0.6s;"/>
+      <circle cx="51" cy="125" r="2.4" fill="#cbd5e1" class="cad-beat" style="animation-delay:1.2s;"/>
+      <text x="108" y="128" text-anchor="end" class="mono" font-size="8.0" fill="#8b97a8">JSUB · GPU</text>
+      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#5f6b7d">MD · HPC PIPELINE</text>
     
     </g>
   </g>
-  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#262c38" stroke-width="1.1"/>
+  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#232c3b" stroke-width="1.1"/>
 </svg>
