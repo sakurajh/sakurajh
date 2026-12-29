@@ -1207,18 +1207,19 @@ def sync_readme_blog_posts(posts: List[Dict[str, str]]) -> None:
 
 
 def sync_readme_asset_versions(asset_hash: str) -> None:
-    """Append ?v=<hash> cache-buster to local ./assets/*.svg links so GitHub CDN updates instantly."""
+    """Use versioned raw.githubusercontent.com URLs so GitHub Camo & browser caches bust immediately."""
     if not README_PATH.exists():
         return
     text = README_PATH.read_text(encoding="utf-8")
+    raw_prefix = f"https://raw.githubusercontent.com/{USERNAME}/{USERNAME}/main/assets/"
     new_text = re.sub(
-        r"(\./assets/[a-zA-Z0-9_-]+\.svg)(?:\?v=[a-zA-Z0-9]+)?",
-        rf"\1?v={asset_hash}",
+        r"(?:\./assets/|https://raw\.githubusercontent\.com/sakurajh/sakurajh/main/assets/)([a-zA-Z0-9_-]+\.svg)(?:\?v=[a-zA-Z0-9]+)?",
+        rf"{raw_prefix}\1?v={asset_hash}",
         text,
     )
     if new_text != text:
         README_PATH.write_text(new_text, encoding="utf-8")
-        print(f"[ok] Updated README SVG cache-buster to ?v={asset_hash}")
+        print(f"[ok] Updated README SVG URLs to raw + ?v={asset_hash}")
 
 
 def main() -> None:
