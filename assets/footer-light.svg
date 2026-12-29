@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="134" viewBox="0 0 900 134" fill="none">
   <defs>
-    <clipPath id="ft-clip-light">
-      <rect x="1" y="1" width="898" height="120" rx="18"/>
-    </clipPath>
-    <linearGradient id="ft-bg-light" x1="0" y1="0" x2="900" y2="122" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fdfbff"/>
-      <stop offset="100%" stop-color="#f6f3ff"/>
+    <clipPath id="ft-clip-light"><rect x="1" y="1" width="898" height="132" rx="20"/></clipPath>
+    <linearGradient id="ft-bg-light" x1="0" y1="0" x2="900" y2="134" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff9fc"/>
+      <stop offset="50%" stop-color="#f6f0ff"/>
+      <stop offset="100%" stop-color="#edf7ff"/>
     </linearGradient>
     <linearGradient id="ft-w1-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.25"/>
       <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25"/>
     </linearGradient>
     <linearGradient id="ft-w2-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0284c7" stop-opacity="0.20"/>
-      <stop offset="50%" stop-color="#ec4899" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#ec4899" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.20"/>
     </linearGradient>
-    <linearGradient id="ft-text-light" x1="280" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ft-text-light" x1="270" y1="0" x2="630" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ec4899"/>
       <stop offset="50%" stop-color="#7c3aed"/>
       <stop offset="100%" stop-color="#0284c7"/>
@@ -26,38 +25,30 @@
   <style><![CDATA[
     .sans { font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
-    @keyframes waveA {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-450px); }
-    }
-    @keyframes waveB {
-      0% { transform: translateX(-450px); }
-      100% { transform: translateX(0px); }
-    }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.25; }
-      50% { opacity: 0.95; }
-    }
+    @keyframes waveA { 0%{transform:translateX(0px);} 100%{transform:translateX(-450px);} }
+    @keyframes waveB { 0%{transform:translateX(-450px);} 100%{transform:translateX(0px);} }
+    @keyframes tw { 0%,100%{opacity:0.25;} 50%{opacity:0.95;} }
     .wave-a { animation: waveA 11s linear infinite; }
     .wave-b { animation: waveB 15s linear infinite; }
-    .tw1 { animation: twinkle 3.2s ease-in-out infinite; }
-    .tw2 { animation: twinkle 4.1s ease-in-out -1.4s infinite; }
-    .tw3 { animation: twinkle 3.7s ease-in-out -2.2s infinite; }
+    .tw1 { animation: tw 3.0s ease-in-out infinite; }
+    .tw2 { animation: tw 3.8s ease-in-out -1.3s infinite; }
   ]]></style>
-
   <g clip-path="url(#ft-clip-light)">
-    <rect x="0" y="0" width="900" height="122" fill="url(#ft-bg-light)"/>
-    <path class="wave-a" d="M0,56 Q112.5,24 225,56 T450,56 T675,56 T900,56 T1125,56 T1350,56 L1350,126 L0,126 Z" fill="url(#ft-w1-light)"/>
-    <path class="wave-b" d="M0,70 Q112.5,98 225,70 T450,70 T675,70 T900,70 T1125,70 T1350,70 L1350,126 L0,126 Z" fill="url(#ft-w2-light)"/>
+    <rect x="0" y="0" width="900" height="134" fill="url(#ft-bg-light)"/>
+    <path class="wave-a" d="M0,62 Q112.5,28 225,62 T450,62 T675,62 T900,62 T1125,62 T1350,62 L1350,136 L0,136 Z" fill="url(#ft-w1-light)"/>
+    <path class="wave-b" d="M0,78 Q112.5,108 225,78 T450,78 T675,78 T900,78 T1125,78 T1350,78 L1350,136 L0,136 Z" fill="url(#ft-w2-light)"/>
+    <!-- Decorative Crescent Moon & Blossoms -->
+    <path d="M96,30 A14,14 0 1,0 112,48 A11,11 0 1,1 96,30 Z" fill="#f472b6" opacity="0.45"/>
+    <g transform="translate(816.0,36.0)"><path d="M0,0 C-3.8,-3.1 -4.7,-8.5 -1.3,-9.5 L0,-7.7 L1.3,-9.5 C4.7,-8.5 3.8,-3.1 0,0 Z" fill="#f472b6" transform="rotate(18.0)"/><path d="M0,0 C-3.8,-3.1 -4.7,-8.5 -1.3,-9.5 L0,-7.7 L1.3,-9.5 C4.7,-8.5 3.8,-3.1 0,0 Z" fill="#f472b6" transform="rotate(90.0)"/><path d="M0,0 C-3.8,-3.1 -4.7,-8.5 -1.3,-9.5 L0,-7.7 L1.3,-9.5 C4.7,-8.5 3.8,-3.1 0,0 Z" fill="#f472b6" transform="rotate(162.0)"/><path d="M0,0 C-3.8,-3.1 -4.7,-8.5 -1.3,-9.5 L0,-7.7 L1.3,-9.5 C4.7,-8.5 3.8,-3.1 0,0 Z" fill="#f472b6" transform="rotate(234.0)"/><path d="M0,0 C-3.8,-3.1 -4.7,-8.5 -1.3,-9.5 L0,-7.7 L1.3,-9.5 C4.7,-8.5 3.8,-3.1 0,0 Z" fill="#f472b6" transform="rotate(306.0)"/><circle cx="0" cy="0" r="1.8" fill="#fde047"/></g>
+    <g transform="translate(842.0,54.0)"><path d="M0,0 C-2.7,-2.3 -3.4,-6.2 -0.9,-6.8 L0,-5.6 L0.9,-6.8 C3.4,-6.2 2.7,-2.3 0,0 Z" fill="#f472b6" transform="rotate(-22.0)"/><path d="M0,0 C-2.7,-2.3 -3.4,-6.2 -0.9,-6.8 L0,-5.6 L0.9,-6.8 C3.4,-6.2 2.7,-2.3 0,0 Z" fill="#f472b6" transform="rotate(50.0)"/><path d="M0,0 C-2.7,-2.3 -3.4,-6.2 -0.9,-6.8 L0,-5.6 L0.9,-6.8 C3.4,-6.2 2.7,-2.3 0,0 Z" fill="#f472b6" transform="rotate(122.0)"/><path d="M0,0 C-2.7,-2.3 -3.4,-6.2 -0.9,-6.8 L0,-5.6 L0.9,-6.8 C3.4,-6.2 2.7,-2.3 0,0 Z" fill="#f472b6" transform="rotate(194.0)"/><path d="M0,0 C-2.7,-2.3 -3.4,-6.2 -0.9,-6.8 L0,-5.6 L0.9,-6.8 C3.4,-6.2 2.7,-2.3 0,0 Z" fill="#f472b6" transform="rotate(266.0)"/><circle cx="0" cy="0" r="1.3" fill="#fde047"/></g>
+    <circle class="tw1" cx="156" cy="36" r="1.8" fill="#ec4899"/>
+    <circle class="tw2" cx="242" cy="52" r="1.4" fill="#0284c7"/>
+    <circle class="tw1" cx="678" cy="32" r="1.8" fill="#7c3aed"/>
+    <circle class="tw2" cx="754" cy="48" r="1.5" fill="#ec4899"/>
 
-    <!-- Subtle Twinkling Stars -->
-    <circle class="tw1" cx="128" cy="30" r="1.8" fill="#ec4899"/>
-    <circle class="tw2" cx="242" cy="48" r="1.4" fill="#0284c7"/>
-    <circle class="tw3" cx="688" cy="28" r="1.8" fill="#7c3aed"/>
-    <circle class="tw1" cx="776" cy="44" r="1.5" fill="#ec4899"/>
-
-    <text x="450" y="54" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="url(#ft-text-light)">保持好奇，持续动手 · Keep Coding ✦</text>
-    <text x="450" y="82" text-anchor="middle" class="mono" font-size="11.2" fill="#475569">sakurajh.xyz  ·  sakura.work.gd  ·  Auto-refreshed daily via GitHub Actions</text>
+    <text x="450" y="56" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="url(#ft-text-light)">保持好奇，持续动手 · Keep Coding ✦</text>
+    <text x="450" y="84" text-anchor="middle" class="mono" font-size="11.2" fill="#475569">sakurajh.xyz  ·  sakura.work.gd  ·  Auto-refreshed daily via GitHub Actions</text>
+    <text x="450" y="108" text-anchor="middle" class="mono" font-size="9.6" letter-spacing="0.8" fill="#64748b">CRAFTED FOR SAKURAJH // NIGHT SAKURA HORIZON</text>
   </g>
-  <rect x="1" y="1" width="898" height="120" rx="18" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="132" rx="20" stroke="#e2e6f3" stroke-width="1.2"/>
 </svg>
