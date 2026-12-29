@@ -12,6 +12,7 @@
 
 <!-- ==================== 社交徽章 ==================== -->
 <div align="center">
+  <a href="https://sakurajh.xyz/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E9%97%A8%E6%88%B7-sakurajh.xyz-6366f1?style=for-the-badge&logo=safari&logoColor=white" alt="Portal"/></a>
   <a href="https://www.sakura.work.gd/"><img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-sakura.work.gd-0ea5e9?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
   <a href="mailto:1853525104@qq.com"><img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-1853525104%40qq.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://blog.csdn.net/Sakura_j_h_"><img src="https://img.shields.io/badge/CSDN-Sakura__j__h_-fc5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN"/></a>
@@ -55,6 +56,37 @@
   <img src="https://skillicons.dev/icons?i=py,cs,java,c,js,ts,html,css,mysql,git,githubactions,linux&theme=light&perline=12" alt="skill icons"/>
 </div>
 
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider"/>
+
+<!-- ==================== 个人双站生态 ==================== -->
+<h2 align="center">🌐 个人双站生态 · 工具门户 & 实战笔记</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 工具与项目门户 · <a href="https://sakurajh.xyz/">sakurajh.xyz</a></h3>
+      <p>开源桌面工具、科学计算流程与在线作品总览入口：</p>
+      <ul>
+        <li><b><a href="https://github.com/sakurajh/gpu-switch-helper">GPU 切换助手</a></b> — 西电超算图形化 JSUB 作业提交助手</li>
+        <li><b><a href="https://github.com/sakurajh/md-workflow-manager">MD Workflow Manager</a></b> — CHARMM-GUI → GROMACS 分子动力学自动化</li>
+        <li><b><a href="https://github.com/sakurajh/python-emotion-system">情绪识别教学系统</a></b> — FastAPI + OpenCV 实时情绪识别、在线考试与 AI 学情画像</li>
+        <li><b><a href="https://github.com/sakurajh/travel-journal">旅行摄影日志</a></b> — 复古胶片风格旅行日志与互动地图</li>
+      </ul>
+      <p><a href="https://sakurajh.xyz/"><b>👉 访问工具与项目门户（sakurajh.xyz）→</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📝 实战技术笔记 · <a href="https://www.sakura.work.gd/">sakura.work.gd</a></h3>
+      <p>2017 年起持续更新 <b>109+ 篇</b> STM32 / Java / MySQL / FastAPI 实战复盘，近期精选：</p>
+      <ul>
+        <li><a href="https://www.sakura.work.gd/2026/12/17/skills-over-mcp-fastapi-server.html"><b>Skills over MCP 实战：给 MCP Server 加载 SKILL.md</b></a></li>
+        <li><a href="https://www.sakura.work.gd/2026/12/15/cve-2026-59414-actuator-trailing-slash-auth-bypass.html"><b>CVE-2026-59414 排查：Actuator 路径多一个末尾斜杠导致授权绕过</b></a></li>
+        <li><a href="https://www.sakura.work.gd/2026/12/11/stm32c5-f103-adc-dma-cmsis-dsp-fir-migration.html"><b>STM32C5 换掉 F103：振动节点 ADC+DMA 与 DSP FIR 迁移账</b></a></li>
+      </ul>
+      <p><a href="https://www.sakura.work.gd/"><b>👉 阅读全部 109+ 篇实战笔记（sakura.work.gd）→</b></a></p>
+    </td>
+  </tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider"/>
 
