@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="56" viewBox="0 0 216 56" fill="none">
+  <defs>
+    <clipPath id="btn-clip-csdn-dark">
+      <rect x="1" y="1" width="214" height="54" rx="14"/>
+    </clipPath>
+    <linearGradient id="btn-bg-csdn-dark" x1="0" y1="0" x2="216" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0e1323"/>
+      <stop offset="100%" stop-color="#131a2f"/>
+    </linearGradient>
+    <linearGradient id="btn-sheen-csdn-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    .sans { font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+    @keyframes sheenSlide {
+      0%, 62% { transform: translateX(-90px) skewX(-20deg); }
+      100% { transform: translateX(300px) skewX(-20deg); }
+    }
+    .sheen { animation: sheenSlide 5.6s ease-in-out 2.8s infinite; }
+  ]]></style>
+  <g clip-path="url(#btn-clip-csdn-dark)">
+    <rect x="1" y="1" width="214" height="54" rx="14" fill="url(#btn-bg-csdn-dark)"/>
+    <circle cx="28" cy="28" r="24" fill="#38bdf8" opacity="0.14"/>
+    <rect class="sheen" x="0" y="0" width="64" height="56" fill="url(#btn-sheen-csdn-dark)"/>
+    <!-- Icon Container -->
+    <rect x="12" y="12" width="32" height="32" rx="10" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(18, 18)"><path d="M10,2.5 L12.2,7.4 L17.5,8 L13.5,11.6 L14.7,17 L10,14.2 L5.3,17 L6.5,11.6 L2.5,8 L7.8,7.4 Z" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="round" fill="#38bdf8" fill-opacity="0.25"/></g>
+    <!-- Labels -->
+    <text x="54" y="25" class="sans" font-size="12.5" font-weight="700" fill="#f8fafc">CSDN · 55.7k+</text>
+    <text x="54" y="42" class="mono" font-size="10.2" fill="#94a3b8">Sakura_j_h_</text>
+    <!-- Right arrow -->
+    <text x="199" y="33" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">↗</text>
+  </g>
+  <rect x="1" y="1" width="214" height="54" rx="14" stroke="#273252" stroke-width="1.1"/>
+</svg>

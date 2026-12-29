@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate white & sakura pink contribution snake SVGs
+      - name: Generate Sakura Aurora contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: sakurajh
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#ec4899&color_dots=#fff1f6,#fce7f3,#f9a8d4,#f472b6,#db2777
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f472b6&color_dots=#fff1f6,#fce7f3,#f9a8d4,#f472b6,#db2777
+            dist/github-contribution-grid-snake.svg?color_snake=#ec4899&color_dots=#f1f5f9,#fbcfe8,#f472b6,#a855f7,#6366f1
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff7eb6&color_dots=#161b22,#3b1d4a,#6d28d9,#c026d3,#ff7eb6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
