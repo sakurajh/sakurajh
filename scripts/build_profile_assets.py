@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Generate warm, seamless, handcrafted minimalist SVGs and sync blog RSS posts for sakurajh."""
+"""Generate understated, architectural monochrome harmonic-wave SVGs and sync blog RSS."""
 from __future__ import annotations
 
 import datetime as dt
@@ -32,37 +32,15 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
-# Restrained, film/editorial muted palette (zero neon RGB)
-LANG_COLORS_DARK: Dict[str, str] = {
-    "Python": "#6ea8d8",
-    "HTML": "#e892af",
-    "TypeScript": "#8f9ce6",
-    "JavaScript": "#e2bd6b",
-    "Java": "#dc8c64",
-    "C": "#73bfa0",
-    "C#": "#b196db",
-    "SQL": "#78a6c8",
-}
-LANG_COLORS_LIGHT: Dict[str, str] = {
-    "Python": "#3b7cb8",
-    "HTML": "#d65a7e",
-    "TypeScript": "#5865c4",
-    "JavaScript": "#c7922e",
-    "Java": "#c4683b",
-    "C": "#3f9674",
-    "C#": "#7d5cb8",
-    "SQL": "#467aa6",
-}
-
 FONT_SANS = (
-    "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', "
-    "'Microsoft YaHei', 'Segoe UI', Helvetica, Arial, sans-serif"
+    "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', "
+    "'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif"
 )
 FONT_SERIF = (
-    "'Georgia', 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Times New Roman', serif"
+    "'Georgia', 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif"
 )
 FONT_MONO = (
-    "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
+    "'SF Mono', ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace"
 )
 
 
@@ -238,105 +216,145 @@ def fmt_compact_num(n: int) -> str:
     return str(n)
 
 
-def theme(mode: str) -> Dict[str, str]:
+def palette(mode: str) -> Dict[str, str]:
     if mode == "dark":
         return {
             "page": "#0d1117",
-            "surface": "#161b22",
-            "ink": "#e6edf3",
-            "ink_sub": "#b1bac4",
-            "ink_muted": "#8b949e",
-            "ink_dim": "#6e7681",
-            "rule": "#262c36",
-            "rule_soft": "#1f242c",
-            "sakura": "#f29cb8",
-            "sakura_soft": "#f7c6d7",
-            "amber": "#e6b86a",
-            "sage": "#6ec89b",
-            "window_sky0": "#131926",
-            "window_sky1": "#231d2d",
-            "desk_stroke": "#9aa4b2",
-            "desk_fill": "#151a22",
-            "laptop_screen": "#1c2330",
-            "lamp_glow": "#f3c77c",
-            "lamp_opacity": "0.11",
-            "steam": "#cbd5e1",
-            "twig": "#8c7484",
+            "bg0": "#0e1218",
+            "bg1": "#121720",
+            "surface": "#11161e",
+            "ink": "#f0f3f6",
+            "ink_mid": "#c9d1d9",
+            "ink_sub": "#8b949e",
+            "ink_dim": "#636c76",
+            "border": "#242b35",
+            "rule": "#1d232c",
+            "wave_hi": "#d0d7de",
+            "wave_mid": "#8b949e",
+            "wave_lo": "#484f58",
+            "accent": "#c8b39a",  # Understated warm titanium / champagne ash
+            "bar_shades": ["#d8dee6", "#a7b1be", "#7c8694", "#57606a", "#3d444d"],
         }
     return {
         "page": "#ffffff",
-        "surface": "#f6f8fa",
-        "ink": "#1f2328",
-        "ink_sub": "#424a53",
-        "ink_muted": "#656d76",
-        "ink_dim": "#8c959f",
-        "rule": "#d8dee4",
-        "rule_soft": "#eaeef2",
-        "sakura": "#d65a7e",
-        "sakura_soft": "#f4a7be",
-        "amber": "#c8872a",
-        "sage": "#2f8f63",
-        "window_sky0": "#fdf4f7",
-        "window_sky1": "#f2f6fc",
-        "desk_stroke": "#57606a",
-        "desk_fill": "#fafbfc",
-        "laptop_screen": "#f0f4f8",
-        "lamp_glow": "#f5be62",
-        "lamp_opacity": "0.18",
-        "steam": "#6e7781",
-        "twig": "#7d606c",
+        "bg0": "#fbfbfc",
+        "bg1": "#f5f6f8",
+        "surface": "#fafafa",
+        "ink": "#141619",
+        "ink_mid": "#32383f",
+        "ink_sub": "#59636e",
+        "ink_dim": "#818b98",
+        "border": "#dfe3e8",
+        "rule": "#eaeef2",
+        "wave_hi": "#24292f",
+        "wave_mid": "#57606a",
+        "wave_lo": "#9ca3af",
+        "accent": "#8c745c",  # Understated warm bronze ink
+        "bar_shades": ["#1f2328", "#4b5563", "#76808c", "#a3acb8", "#cdd4dc"],
     }
 
 
+def build_periodic_harmonic_path(
+    y_base: float,
+    amp1: float,
+    amp2: float,
+    phase1: float,
+    phase2: float,
+    period: float = 450.0,
+    total_w: float = 1350.0,
+    step: float = 15.0,
+) -> str:
+    """Build a mathematically exact periodic harmonic curve tiled cleanly across total_w."""
+    pts: List[Tuple[float, float]] = []
+    x = 0.0
+    while x <= total_w + 0.1:
+        t = (2.0 * math.pi * x) / period
+        y = y_base + amp1 * math.sin(t + phase1) + amp2 * math.sin(2.0 * t + phase2)
+        pts.append((x, y))
+        x += step
+    cmds = [f"M{pts[0][0]:.1f},{pts[0][1]:.1f}"]
+    for i in range(1, len(pts)):
+        prev_x, prev_y = pts[i - 1]
+        cur_x, cur_y = pts[i]
+        mx = (prev_x + cur_x) / 2.0
+        my = (prev_y + cur_y) / 2.0
+        cmds.append(f"Q{prev_x:.1f},{prev_y:.1f} {mx:.1f},{my:.1f}")
+    cmds.append(f"L{pts[-1][0]:.1f},{pts[-1][1]:.1f}")
+    return " ".join(cmds)
+
+
 def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
-    """Seamless GitHub-blended handcrafted studio desk & gentle sakura illustration."""
-    t = theme(mode)
+    """Architectural monochrome hero with 18 layered harmonic moire silk waves."""
+    p = palette(mode)
+    public_repos = int(data.get("public_repos", 24))
+    csdn_views = fmt_compact_num(int(data.get("csdn", {}).get("views", 55660)))
 
-    # Just 5 delicate, slow, airy sakura petals (natural, never noisy)
-    petals = [
-        (606, 10.5, -1.5, 0.85),
-        (672, 13.0, -5.8, 0.65),
-        (736, 11.4, -3.2, 0.78),
-        (792, 14.2, -9.1, 0.62),
-        (560, 12.6, -7.4, 0.58),
-    ]
-    petal_nodes = []
-    for i, (px, dur, delay, sc) in enumerate(petals):
-        cls = "petal-a" if i % 2 == 0 else "petal-b"
-        petal_nodes.append(
-            f'<g transform="translate({px}, 28)">'
-            f'<g class="{cls}" style="animation-duration:{dur:.1f}s;animation-delay:{delay:.1f}s;">'
-            f'<path d="M0,-5.5 C3.2,-5 5,-1.4 3.4,2.8 C2.2,5.2 0.8,5.8 0,3.8 '
-            f'C-0.8,5.8 -2.2,5.2 -3.4,2.8 C-5,-1.4 -3.2,-5 0,-5.5 Z" '
-            f'fill="{t["sakura"]}" opacity="0.72" transform="scale({sc:.2f})"/>'
-            f"</g></g>"
+    # Three opposing wave strata creating genuine serene moire silk motion
+    group_a = []
+    for i in range(6):
+        d = build_periodic_harmonic_path(
+            y_base=112 + i * 16.5,
+            amp1=24 + i * 2.2,
+            amp2=7.5 + (i % 3) * 2.5,
+            phase1=i * 0.42,
+            phase2=i * 0.78,
         )
-    petals_svg = "\n      ".join(petal_nodes)
+        op = 0.16 + (5 - abs(i - 2.5)) * 0.068
+        sw = 0.95 if i != 2 else 1.35
+        col = p["accent"] if i == 2 else p["wave_hi"]
+        group_a.append(f'<path d="{d}" stroke="{col}" stroke-width="{sw:.2f}" opacity="{op:.2f}" fill="none"/>')
 
-    # Moon for dark mode, soft sun for light mode inside the arched window
-    celestial = (
-        f'<path d="M746,56 A11,11 0 1,0 759,70 A8.5,8.5 0 1,1 746,56 Z" fill="{t["amber"]}" opacity="0.82"/>'
-        f'<circle cx="634" cy="64" r="1.2" fill="{t["ink_sub"]}" class="tw"/>'
-        f'<circle cx="688" cy="48" r="1.0" fill="{t["sakura_soft"]}" class="tw" style="animation-delay:1.4s;"/>'
-        f'<circle cx="718" cy="84" r="1.1" fill="{t["ink_sub"]}" class="tw" style="animation-delay:2.6s;"/>'
-        if mode == "dark"
-        else f'<circle cx="748" cy="64" r="12" fill="{t["amber"]}" opacity="0.22"/>'
-        f'<circle cx="748" cy="64" r="7" fill="{t["amber"]}" opacity="0.45"/>'
-        f'<path d="M626,76 Q640,68 654,75 Q664,71 674,77" stroke="{t["sakura_soft"]}" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>'
-    )
+    group_b = []
+    for i in range(6):
+        d = build_periodic_harmonic_path(
+            y_base=122 + i * 15.0,
+            amp1=19 + i * 1.8,
+            amp2=6.0 + (i % 2) * 3.0,
+            phase1=1.4 + i * 0.36,
+            phase2=0.5 + i * 0.65,
+        )
+        op = 0.11 + (5 - abs(i - 2.5)) * 0.042
+        group_b.append(f'<path d="{d}" stroke="{p["wave_mid"]}" stroke-width="0.85" opacity="{op:.2f}" fill="none"/>')
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" fill="none">
+    group_c = []
+    for i in range(5):
+        d = build_periodic_harmonic_path(
+            y_base=98 + i * 21.0,
+            amp1=30 - i * 2.0,
+            amp2=9.0,
+            phase1=2.6 + i * 0.50,
+            phase2=1.9 + i * 0.40,
+        )
+        op = 0.09 + (4 - abs(i - 2.0)) * 0.030
+        group_c.append(f'<path d="{d}" stroke="{p["wave_lo"]}" stroke-width="0.75" opacity="{op:.2f}" fill="none"/>')
+
+    waves_a = "\n        ".join(group_a)
+    waves_b = "\n        ".join(group_b)
+    waves_c = "\n        ".join(group_c)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" fill="none">
   <defs>
-    <clipPath id="win-clip-{mode}">
-      <path d="M582,166 V94 A96,68 0 0 1 774,94 V166 Z"/>
+    <clipPath id="hero-clip-{mode}">
+      <rect x="0.5" y="0.5" width="899" height="271" rx="10"/>
     </clipPath>
-    <linearGradient id="win-sky-{mode}" x1="678" y1="26" x2="678" y2="166" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="{t['window_sky0']}"/>
-      <stop offset="100%" stop-color="{t['window_sky1']}"/>
+    <linearGradient id="hero-bg-{mode}" x1="0" y1="0" x2="900" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{p['bg0']}"/>
+      <stop offset="100%" stop-color="{p['bg1']}"/>
     </linearGradient>
-    <linearGradient id="lamp-cone-{mode}" x1="560" y1="126" x2="594" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="{t['lamp_glow']}" stop-opacity="{t['lamp_opacity']}"/>
-      <stop offset="100%" stop-color="{t['lamp_glow']}" stop-opacity="0"/>
+    <!-- Smooth left-side mask so waves dissolve softly behind typography -->
+    <linearGradient id="wave-mask-grad-{mode}" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.06"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="56%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="92%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.10"/>
+    </linearGradient>
+    <mask id="wave-mask-{mode}">
+      <rect x="0" y="0" width="900" height="272" fill="url(#wave-mask-grad-{mode})"/>
+    </mask>
+    <linearGradient id="accent-line-{mode}" x1="44" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{p['accent']}" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="{p['accent']}" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -344,134 +362,68 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
     .sans {{ font-family: {FONT_SANS}; }}
     .serif {{ font-family: {FONT_SERIF}; }}
     .mono {{ font-family: {FONT_MONO}; }}
-    @keyframes drawBrush {{
-      0% {{ stroke-dashoffset: 160; }}
-      35%, 100% {{ stroke-dashoffset: 0; }}
+    @keyframes driftLeftA {{
+      0% {{ transform: translateX(0px); }}
+      100% {{ transform: translateX(-450px); }}
     }}
-    @keyframes swayTwig {{
-      0%, 100% {{ transform: rotate(0deg); }}
-      50% {{ transform: rotate(2.8deg); }}
+    @keyframes driftRightB {{
+      0% {{ transform: translateX(-450px); }}
+      100% {{ transform: translateX(0px); }}
     }}
-    @keyframes steamRise {{
-      0% {{ transform: translateY(4px); opacity: 0; }}
-      30% {{ opacity: 0.65; }}
-      80% {{ opacity: 0.25; }}
-      100% {{ transform: translateY(-16px); opacity: 0; }}
+    @keyframes driftLeftC {{
+      0% {{ transform: translateX(0px); }}
+      100% {{ transform: translateX(-450px); }}
     }}
-    @keyframes petalA {{
-      0% {{ transform: translate(0px, 0px) rotate(0deg); opacity: 0; }}
-      12% {{ opacity: 0.85; }}
-      82% {{ opacity: 0.65; }}
-      100% {{ transform: translate(-52px, 148px) rotate(220deg); opacity: 0; }}
+    @keyframes quietPulse {{
+      0%, 100% {{ opacity: 0.35; }}
+      50% {{ opacity: 0.95; }}
     }}
-    @keyframes petalB {{
-      0% {{ transform: translate(0px, 0px) rotate(18deg); opacity: 0; }}
-      15% {{ opacity: 0.8; }}
-      82% {{ opacity: 0.6; }}
-      100% {{ transform: translate(-64px, 148px) rotate(-190deg); opacity: 0; }}
-    }}
-    @keyframes caretBlink {{
-      0%, 49% {{ opacity: 0.9; }}
-      50%, 100% {{ opacity: 0.15; }}
-    }}
-    @keyframes breathe {{
-      0%, 100% {{ opacity: 0.45; }}
-      50% {{ opacity: 1; }}
-    }}
-    .brush-line {{ stroke-dasharray: 160; animation: drawBrush 3.2s ease-out forwards; }}
-    .twig-sway {{ transform-origin: 808px 180px; animation: swayTwig 6.2s ease-in-out infinite; }}
-    .steam-1 {{ animation: steamRise 3.2s ease-in-out infinite; }}
-    .steam-2 {{ animation: steamRise 3.2s ease-in-out -1.1s infinite; }}
-    .steam-3 {{ animation: steamRise 3.2s ease-in-out -2.2s infinite; }}
-    .petal-a {{ animation: petalA 11s linear infinite; }}
-    .petal-b {{ animation: petalB 13s linear infinite; }}
-    .caret {{ animation: caretBlink 1.15s step-end infinite; }}
-    .tw {{ animation: breathe 3.6s ease-in-out infinite; }}
+    .strata-a {{ animation: driftLeftA 24s linear infinite; }}
+    .strata-b {{ animation: driftRightB 32s linear infinite; }}
+    .strata-c {{ animation: driftLeftC 42s linear infinite; }}
+    .quiet-dot {{ animation: quietPulse 4s ease-in-out infinite; }}
   ]]></style>
 
-  <!-- Seamless Page Background (no chunky card border) -->
-  <rect x="0" y="0" width="880" height="252" fill="{t['page']}"/>
+  <g clip-path="url(#hero-clip-{mode})">
+    <rect x="0" y="0" width="900" height="272" fill="url(#hero-bg-{mode})"/>
 
-  <!-- LEFT: Warm Human Editorial Intro -->
-  <text x="8" y="42" class="mono" font-size="11.5" letter-spacing="0.4" fill="{t['ink_dim']}">xi'an · utc+8 · since 2017</text>
-
-  <text x="8" y="96" class="sans" font-size="40" font-weight="700" letter-spacing="-0.8" fill="{t['ink']}">Hi, 我是小赵</text>
-  <text x="260" y="94" class="mono" font-size="17" font-weight="500" fill="{t['sakura']}">@sakurajh</text>
-
-  <!-- Hand-drawn brush underline precisely beneath 小赵 -->
-  <path class="brush-line" d="M154,107 C184,103.5 214,103.5 242,108" stroke="{t['sakura']}" stroke-width="2.6" stroke-linecap="round" opacity="0.82"/>
-
-  <text x="8" y="144" class="sans" font-size="15.2" fill="{t['ink_sub']}">平时写点趁手的小工具，折腾 3D 交互、超算脚本和电路板。</text>
-  <text x="8" y="172" class="serif" font-size="14.2" font-style="italic" fill="{t['ink_muted']}">「不必仰望别人，自己亦是风景」</text>
-
-  <!-- Quiet living note line -->
-  <circle cx="14" cy="212" r="3.4" fill="{t['sage']}" class="tw"/>
-  <text x="26" y="216" class="sans" font-size="12.5" fill="{t['ink_dim']}">最近在做：Three.js 机械臂演示 · 分子动力学流程工具 · 独立技术笔记</text>
-
-  <!-- RIGHT: Handcrafted Cozy Desk & Arched Window Illustration -->
-  <g>
-    <!-- Soft Arched Window -->
-    <path d="M582,166 V94 A96,68 0 0 1 774,94 V166 Z" fill="url(#win-sky-{mode})" stroke="{t['rule']}" stroke-width="1.3"/>
-    <g clip-path="url(#win-clip-{mode})">
-      {celestial}
-      <!-- Distant quiet roof/hill horizon outside window -->
-      <path d="M578,150 Q636,134 694,146 T780,142 L780,170 L578,170 Z" fill="{t['surface']}" opacity="0.85"/>
-      <!-- Slow drifting petals past the window -->
-      {petals_svg}
-    </g>
-    <!-- Delicate Window Mullions -->
-    <line x1="678" y1="27" x2="678" y2="166" stroke="{t['rule']}" stroke-width="1.1"/>
-    <line x1="582" y1="116" x2="774" y2="116" stroke="{t['rule']}" stroke-width="1.1"/>
-    <!-- Window Sill -->
-    <line x1="570" y1="166" x2="786" y2="166" stroke="{t['desk_stroke']}" stroke-width="1.5" stroke-linecap="round"/>
-
-    <!-- Warm Desk Lamp (Left of Desk) -->
-    <polygon points="558,128 532,210 622,210 578,128" fill="url(#lamp-cone-{mode})"/>
-    <path d="M544,210 L544,198 L534,158 L556,126" stroke="{t['desk_stroke']}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M546,124 L574,116 L580,130 L552,134 Z" fill="{t['desk_fill']}" stroke="{t['desk_stroke']}" stroke-width="1.5" stroke-linejoin="round"/>
-    <circle cx="566" cy="130" r="3" fill="{t['amber']}" opacity="0.9"/>
-    <line x1="534" y1="210" x2="558" y2="210" stroke="{t['desk_stroke']}" stroke-width="2" stroke-linecap="round"/>
-
-    <!-- Minimal Open Laptop on Desk -->
-    <rect x="614" y="150" width="96" height="54" rx="5" fill="{t['laptop_screen']}" stroke="{t['desk_stroke']}" stroke-width="1.5"/>
-    <!-- Tiny Code Lines + Blinking Cursor on Screen -->
-    <line x1="626" y1="164" x2="652" y2="164" stroke="{t['sakura']}" stroke-width="2" stroke-linecap="round"/>
-    <line x1="658" y1="164" x2="682" y2="164" stroke="{t['ink_dim']}" stroke-width="2" stroke-linecap="round"/>
-    <line x1="632" y1="174" x2="672" y2="174" stroke="{t['ink_muted']}" stroke-width="2" stroke-linecap="round"/>
-    <line x1="632" y1="184" x2="660" y2="184" stroke="{t['sage']}" stroke-width="2" stroke-linecap="round"/>
-    <rect class="caret" x="665" y="180.5" width="4.5" height="7" rx="1" fill="{t['sakura']}"/>
-    <!-- Laptop Base -->
-    <path d="M604,204 H720 L714,210 H610 Z" fill="{t['desk_fill']}" stroke="{t['desk_stroke']}" stroke-width="1.5" stroke-linejoin="round"/>
-
-    <!-- Warm Ceramic Coffee Mug + Rising Steam -->
-    <g>
-      <path class="steam-1" d="M746,184 Q743,178 747,172" stroke="{t['steam']}" stroke-width="1.3" stroke-linecap="round"/>
-      <path class="steam-2" d="M752,182 Q755,176 751,170" stroke="{t['steam']}" stroke-width="1.3" stroke-linecap="round"/>
-      <path class="steam-3" d="M758,184 Q755,178 759,173" stroke="{t['steam']}" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M740,189 H764 V206 A4,4 0 0 1 760,210 H744 A4,4 0 0 1 740,206 Z" fill="{t['desk_fill']}" stroke="{t['desk_stroke']}" stroke-width="1.5"/>
-      <path d="M764,193 C771,193 771,204 764,204" stroke="{t['desk_stroke']}" stroke-width="1.5" fill="none"/>
+    <!-- Serene Layered Parametric Harmonic Silk Waves -->
+    <g mask="url(#wave-mask-{mode})">
+      <g class="strata-c">
+        {waves_c}
+      </g>
+      <g class="strata-b">
+        {waves_b}
+      </g>
+      <g class="strata-a">
+        {waves_a}
+      </g>
     </g>
 
-    <!-- Ceramic Vase + Gently Swaying Sakura Twig -->
-    <g class="twig-sway">
-      <path d="M808,180 C812,158 824,142 842,126" stroke="{t['twig']}" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M816,158 C806,148 800,144 794,138" stroke="{t['twig']}" stroke-width="1.4" stroke-linecap="round"/>
-      <!-- Soft Sakura Blossoms on the Twig -->
-      <circle cx="842" cy="126" r="5" fill="{t['sakura']}" opacity="0.88"/>
-      <circle cx="842" cy="126" r="1.6" fill="{t['amber']}"/>
-      <circle cx="826" cy="142" r="4.2" fill="{t['sakura_soft']}" opacity="0.9"/>
-      <circle cx="826" cy="142" r="1.3" fill="{t['amber']}"/>
-      <circle cx="794" cy="138" r="4.4" fill="{t['sakura']}" opacity="0.85"/>
-      <circle cx="794" cy="138" r="1.4" fill="{t['amber']}"/>
-    </g>
-    <path d="M801,180 H815 L819,206 A4,4 0 0 1 815,210 H801 A4,4 0 0 1 797,206 Z" fill="{t['surface']}" stroke="{t['desk_stroke']}" stroke-width="1.5"/>
+    <!-- Quiet Architectural Corner Index -->
+    <circle class="quiet-dot" cx="48" cy="46" r="2.6" fill="{p['accent']}"/>
+    <text x="61" y="50" class="mono" font-size="10.8" letter-spacing="2.4" fill="{p['ink_dim']}">SAKURAJH  /  XI'AN</text>
+    <text x="856" y="50" text-anchor="end" class="mono" font-size="10.2" letter-spacing="1.6" fill="{p['ink_dim']}">EST. 2017</text>
 
-    <!-- Clean Desk Horizon Line -->
-    <line x1="518" y1="210" x2="866" y2="210" stroke="{t['rule']}" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Editorial Contrast Lockup: Authoritative Bold CN + Ultra-Light Latin -->
+    <text x="44" y="118" class="sans" font-size="46" font-weight="700" letter-spacing="-0.5" fill="{p['ink']}">小赵</text>
+    <text x="152" y="118" class="sans" font-size="36" font-weight="300" letter-spacing="0.4" fill="{p['ink_sub']}">sakurajh</text>
+
+    <!-- Whisper-thin warm metallic accent rule -->
+    <rect x="44" y="135" width="176" height="1.2" fill="url(#accent-line-{mode})"/>
+
+    <!-- Calm, Composed Positioning -->
+    <text x="44" y="166" class="sans" font-size="14.8" font-weight="400" letter-spacing="0.3" fill="{p['ink_mid']}">三维可视化 · 科学计算工具 · 全栈与嵌入式工程</text>
+    <text x="44" y="193" class="serif" font-size="13.2" fill="{p['ink_dim']}">不必仰望别人，自己亦是风景。</text>
+
+    <!-- Architectural Footer Bar Inside Hero -->
+    <line x1="44" y1="224" x2="856" y2="224" stroke="{p['rule']}" stroke-width="1"/>
+    <text x="44" y="248" class="mono" font-size="10.8" letter-spacing="0.6" fill="{p['ink_sub']}">sakurajh.xyz   ·   sakura.work.gd   ·   1853525104@qq.com</text>
+    <text x="856" y="248" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.8" fill="{p['ink_dim']}">{public_repos} REPOS  ·  {BLOG_BASE_POST_COUNT}+ NOTES  ·  CSDN {csdn_views}</text>
   </g>
 
-  <!-- Subtle Hairline Bottom Rule separating Hero from Markdown -->
-  <line x1="8" y1="246" x2="872" y2="246" stroke="{t['rule_soft']}" stroke-width="1"/>
+  <!-- Crisp 1px Architectural Frame -->
+  <rect x="0.5" y="0.5" width="899" height="271" rx="10" stroke="{p['border']}" stroke-width="1"/>
 </svg>
 '''
 
@@ -500,86 +452,45 @@ def build_smooth_path(points: List[Tuple[float, float]], y_max: float) -> str:
     return " ".join(cmds)
 
 
-def build_stats_svg(mode: str, data: Dict[str, Any]) -> str:
-    """Tufte-inspired seamless editorial data strip (no chunky box, GitHub-native language bar + quiet sparkline)."""
-    t = theme(mode)
-    lang_palette = LANG_COLORS_DARK if mode == "dark" else LANG_COLORS_LIGHT
+def build_overview_svg(mode: str, data: Dict[str, Any]) -> str:
+    """Swiss monochrome architectural overview strip (clean numbers + silver curve + 3px lang bar)."""
+    p = palette(mode)
+    shades = p["bar_shades"]
 
     public_repos = int(data.get("public_repos", 24))
     stars = int(data.get("stars", 16))
-    contribs_year = int(data.get("contributions_year", 111))
+    contribs_year = int(data.get("contributions_year", 112))
     csdn = data.get("csdn", {})
     csdn_views = fmt_compact_num(int(csdn.get("views", 55660)))
     csdn_original = int(csdn.get("original", 100))
     csdn_fans = int(csdn.get("fans", 409))
     updated_date = data.get("updated_date", dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d"))
 
-    # Top 5 quiet editorial numbers (no boxes, just crisp typographic alignment)
-    stats_items = [
-        (f"{public_repos}", "公开仓库"),
-        (f"{stars}", "累计 Stars"),
-        (f"{contribs_year}", "近一年提交"),
-        (f"{csdn_views}", f"CSDN 阅读 · {csdn_original} 原创 / {csdn_fans} 粉"),
-        (f"{BLOG_BASE_POST_COUNT}+", "独立技术博客"),
+    # Left 2x2 Swiss Typographic Metrics
+    quads = [
+        (36, 46, f"{public_repos}", f"开源仓库 · {stars} Stars"),
+        (246, 46, f"{contribs_year}", "近一年贡献提交"),
+        (36, 104, f"{csdn_views}", f"CSDN 阅读 · {csdn_original} 原创 / {csdn_fans} 粉"),
+        (246, 104, f"{BLOG_BASE_POST_COUNT}+", "独立技术笔记 · sakura.work.gd"),
     ]
-    stat_x = [12, 134, 266, 412, 720]
-    stat_nodes = []
-    for x, (val, label) in zip(stat_x, stats_items):
-        stat_nodes.append(
-            f'<text x="{x}" y="40" class="mono" font-size="22" font-weight="700" fill="{t["ink"]}">{escape(val)}</text>'
-            f'<text x="{x}" y="58" class="sans" font-size="11.2" fill="{t["ink_muted"]}">{escape(label)}</text>'
+    quad_nodes = []
+    for x, y, val, sub in quads:
+        quad_nodes.append(
+            f'<text x="{x}" y="{y}" class="mono" font-size="22" font-weight="600" fill="{p["ink"]}">{escape(val)}</text>'
+            f'<text x="{x}" y="{y + 18}" class="sans" font-size="11.0" fill="{p["ink_sub"]}">{escape(sub)}</text>'
         )
-    stats_svg = "\n  ".join(stat_nodes)
+    quads_svg = "\n  ".join(quad_nodes)
 
-    # Bottom-Left: GitHub-native single stacked language bar (clean & understated!)
-    top_langs = (data.get("top_langs") or [
-        {"name": "Python", "pct": 25.5},
-        {"name": "HTML", "pct": 23.3},
-        {"name": "TypeScript", "pct": 19.3},
-        {"name": "JavaScript", "pct": 16.6},
-        {"name": "Java", "pct": 5.8},
-    ])[:5]
-    total_pct = sum(float(x.get("pct", 0.0)) for x in top_langs) or 100.0
-    bar_x0 = 12.0
-    bar_w = 396.0
-    seg_nodes = []
-    leg_nodes = []
-    cx = bar_x0
-    for idx, item in enumerate(top_langs):
-        raw_name = item.get("name", "Code")
-        disp = "HTML/3D" if raw_name == "HTML" else raw_name
-        pct = float(item.get("pct", 0.0))
-        col = lang_palette.get(raw_name, t["sakura"])
-        sw = bar_w * (pct / total_pct)
-        gap = 2.0 if idx < len(top_langs) - 1 else 0.0
-        seg_nodes.append(
-            f'<rect x="{cx:.1f}" y="106" width="{max(4.0, sw - gap):.1f}" height="8" rx="1.5" fill="{col}"/>'
-        )
-        cx += sw
-
-        # Two clean rows of legend items underneath (3 on row 1, 2 on row 2)
-        row = 0 if idx < 3 else 1
-        col_i = idx if idx < 3 else idx - 3
-        lx = 12 + col_i * 134
-        ly = 134 + row * 20
-        leg_nodes.append(
-            f'<circle cx="{lx + 4}" cy="{ly - 3.5}" r="3.6" fill="{col}"/>'
-            f'<text x="{lx + 13}" y="{ly}" class="sans" font-size="11.2" fill="{t["ink_sub"]}">{escape(disp)}</text>'
-            f'<text x="{lx + 114}" y="{ly}" text-anchor="end" class="mono" font-size="10.6" fill="{t["ink_dim"]}">{pct:.1f}%</text>'
-        )
-    segs_svg = "\n    ".join(seg_nodes)
-    legs_svg = "\n    ".join(leg_nodes)
-
-    # Bottom-Right: Clean Tufte-style 12-month sparkline
+    # Right 12-Month Monochrome Silver Activity Curve
     series = (data.get("monthly_series") or [])[-12:]
     if not series:
         series = [{"month": f"2026-{m:02d}", "count": c} for m, c in enumerate([23, 0, 0, 0, 12, 0, 0, 0, 0, 59, 10, 6], 1)]
     max_val = max((int(m.get("count", 0)) for m in series), default=1) or 1
     peak_entry = max(series, key=lambda m: int(m.get("count", 0)))
-    peak_text = f"最高 {int(peak_entry['month'][5:])}月 · {peak_entry['count']} 次"
+    peak_text = f"PEAK {peak_entry['month'][5:]}M · {peak_entry['count']}"
 
-    gx0, gx1 = 456.0, 864.0
-    gy_top, gy_bot = 98.0, 142.0
+    gx0, gx1 = 486.0, 864.0
+    gy_top, gy_bot = 52.0, 104.0
     step_x = (gx1 - gx0) / max(1, len(series) - 1)
     pts: List[Tuple[float, float]] = []
     for i, m in enumerate(series):
@@ -591,112 +502,124 @@ def build_stats_svg(mode: str, data: Dict[str, Any]) -> str:
 
     curve_d = build_smooth_path(pts, gy_bot)
     area_d = f"{curve_d} L{pts[-1][0]:.1f},{gy_bot:.1f} L{pts[0][0]:.1f},{gy_bot:.1f} Z"
-    last_x, last_y = pts[-1]
+    ticks_svg = "\n    ".join(
+        f'<text x="{px:.1f}" y="121" text-anchor="middle" class="mono" font-size="9.0" fill="{p["ink_dim"]}">{escape(m["month"][5:])}</text>'
+        for (px, _), m in zip(pts, series)
+    )
 
-    month_ticks = []
-    for (px, _), m in zip(pts, series):
-        month_ticks.append(
-            f'<text x="{px:.1f}" y="157" text-anchor="middle" class="mono" font-size="9.2" fill="{t["ink_dim"]}">{escape(m["month"][5:])}</text>'
+    # Bottom 3px Ultra-Refined Monochrome Proportional Language Bar
+    top_langs = (data.get("top_langs") or [
+        {"name": "Python", "pct": 25.5},
+        {"name": "HTML", "pct": 23.3},
+        {"name": "TypeScript", "pct": 19.3},
+        {"name": "JavaScript", "pct": 16.6},
+        {"name": "Java", "pct": 5.8},
+    ])[:5]
+    total_pct = sum(float(x.get("pct", 0.0)) for x in top_langs) or 100.0
+    bx = 36.0
+    bw = 828.0
+    seg_nodes = []
+    leg_parts = []
+    for idx, item in enumerate(top_langs):
+        raw_name = item.get("name", "Code")
+        disp = "HTML / 3D" if raw_name == "HTML" else raw_name
+        pct = float(item.get("pct", 0.0))
+        sw = bw * (pct / total_pct)
+        gap = 3.0 if idx < len(top_langs) - 1 else 0.0
+        col = shades[idx % len(shades)]
+        seg_nodes.append(
+            f'<rect x="{bx:.1f}" y="144" width="{max(4.0, sw - gap):.1f}" height="3.2" rx="1.6" fill="{col}"/>'
         )
-    ticks_svg = "\n    ".join(month_ticks)
+        bx += sw
+        lx = 36 + idx * 144
+        leg_parts.append(
+            f'<rect x="{lx}" y="159" width="7" height="7" rx="1.5" fill="{col}"/>'
+            f'<text x="{lx + 13}" y="166" class="mono" font-size="10.2" fill="{p["ink_sub"]}">{escape(disp)} <tspan fill="{p["ink_dim"]}">{pct:.1f}%</tspan></text>'
+        )
+    segs_svg = "\n  ".join(seg_nodes)
+    legs_svg = "\n  ".join(leg_parts)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" fill="none">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" fill="none">
   <defs>
-    <clipPath id="bar-clip-{mode}">
-      <rect x="12" y="106" width="396" height="8" rx="4"/>
-    </clipPath>
-    <linearGradient id="spark-fill-{mode}" x1="0" y1="96" x2="0" y2="144" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="{t['sakura']}" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="{t['sakura']}" stop-opacity="0"/>
+    <linearGradient id="ov-bg-{mode}" x1="0" y1="0" x2="900" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{p['bg0']}"/>
+      <stop offset="100%" stop-color="{p['bg1']}"/>
     </linearGradient>
-    <path id="spark-path-{mode}" d="{curve_d}"/>
+    <linearGradient id="ov-fill-{mode}" x1="0" y1="50" x2="0" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{p['wave_hi']}" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="{p['wave_hi']}" stop-opacity="0"/>
+    </linearGradient>
+    <path id="ov-curve-{mode}" d="{curve_d}"/>
   </defs>
   <style><![CDATA[
     .sans {{ font-family: {FONT_SANS}; }}
     .mono {{ font-family: {FONT_MONO}; }}
-    @keyframes pulseDot {{
-      0%, 100% {{ r: 3.2px; opacity: 0.9; }}
-      50% {{ r: 5.5px; opacity: 0.25; }}
-    }}
-    .pulse-ring {{ animation: pulseDot 2.4s ease-in-out infinite; }}
   ]]></style>
 
-  <!-- Seamless Page Background -->
-  <rect x="0" y="0" width="880" height="170" fill="{t['page']}"/>
-  <line x1="8" y1="2" x2="872" y2="2" stroke="{t['rule_soft']}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="183" rx="10" fill="url(#ov-bg-{mode})" stroke="{p['border']}" stroke-width="1"/>
 
-  <!-- Top Quiet Typographic Metrics -->
-  {stats_svg}
+  <!-- Left 2x2 Architectural Metrics -->
+  {quads_svg}
 
-  <line x1="12" y1="74" x2="868" y2="74" stroke="{t['rule_soft']}" stroke-width="1"/>
+  <!-- Subtle Vertical Hairline -->
+  <line x1="454" y1="24" x2="454" y2="122" stroke="{p['rule']}" stroke-width="1"/>
 
-  <!-- Bottom-Left: Native-style Segmented Language Bar -->
-  <text x="12" y="95" class="sans" font-size="11.5" font-weight="600" fill="{t['ink_muted']}">常用语言分布</text>
-  <g clip-path="url(#bar-clip-{mode})">
-    <rect x="12" y="106" width="396" height="8" fill="{t['rule_soft']}"/>
-    {segs_svg}
-  </g>
-  <g>{legs_svg}</g>
+  <!-- Right 12-Month Monochrome Activity Trace -->
+  <text x="486" y="34" class="mono" font-size="10.2" letter-spacing="1.4" fill="{p['ink_sub']}">12-MONTH ACTIVITY</text>
+  <text x="864" y="34" text-anchor="end" class="mono" font-size="9.8" letter-spacing="0.8" fill="{p['ink_dim']}">{escape(peak_text)}</text>
 
-  <!-- Bottom-Right: Quiet 12-Month Commit Sparkline -->
-  <text x="456" y="95" class="sans" font-size="11.5" font-weight="600" fill="{t['ink_muted']}">近 12 个月提交走势</text>
-  <text x="864" y="95" text-anchor="end" class="mono" font-size="10.2" fill="{t['ink_dim']}">{escape(peak_text)} · 更新于 {escape(updated_date)}</text>
+  <line x1="486" y1="104" x2="864" y2="104" stroke="{p['rule']}" stroke-width="1"/>
+  <path d="{area_d}" fill="url(#ov-fill-{mode})"/>
+  <path d="{curve_d}" stroke="{p['wave_hi']}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85"/>
+  <g>{ticks_svg}</g>
 
-  <line x1="456" y1="142" x2="864" y2="142" stroke="{t['rule_soft']}" stroke-width="1"/>
-  <path d="{area_d}" fill="url(#spark-fill-{mode})"/>
-  <path d="{curve_d}" stroke="{t['sakura']}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-
-  <!-- Subtle Breathing Point at Latest Month + Slow Quiet Glider -->
-  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="4.5" fill="{t['sakura']}" opacity="0.28" class="pulse-ring"/>
-  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="2.8" fill="{t['sakura']}"/>
-  <circle r="2.3" fill="{t['amber']}" opacity="0.85">
-    <animateMotion dur="9s" repeatCount="indefinite">
-      <mpath href="#spark-path-{mode}"/>
+  <!-- Quiet Travelling Silver Point along Curve -->
+  <circle r="2.6" fill="{p['accent']}">
+    <animateMotion dur="10s" repeatCount="indefinite">
+      <mpath href="#ov-curve-{mode}"/>
     </animateMotion>
   </circle>
 
-  <g>{ticks_svg}</g>
-  <line x1="8" y1="168" x2="872" y2="168" stroke="{t['rule_soft']}" stroke-width="1"/>
+  <!-- Bottom 3px Monochrome Language Distribution Bar -->
+  <line x1="36" y1="133" x2="864" y2="133" stroke="{p['rule']}" stroke-width="1"/>
+  {segs_svg}
+  {legs_svg}
+  <text x="864" y="166" text-anchor="end" class="mono" font-size="9.4" fill="{p['ink_dim']}">SYNCED {escape(updated_date)}</text>
 </svg>
 '''
 
 
 def build_footer_svg(mode: str) -> str:
-    """Whisper-quiet seamless ink-wave & drifting petals footer."""
-    t = theme(mode)
-    wave = "M0,26 Q110,14 220,26 T440,26 T660,26 T880,26 T1100,26 T1320,26"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" fill="none">
+    """Whisper-quiet 3-strand monochrome harmonic footer echoing the Hero."""
+    p = palette(mode)
+    w1 = build_periodic_harmonic_path(24, 9.0, 2.5, 0.2, 0.8)
+    w2 = build_periodic_harmonic_path(27, 7.5, 2.0, 1.5, 1.4)
+    w3 = build_periodic_harmonic_path(30, 6.0, 1.8, 2.8, 0.3)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" fill="none">
   <defs>
-    <clipPath id="ft-clip-{mode}"><rect x="8" y="0" width="864" height="72"/></clipPath>
-    <linearGradient id="ft-fade-{mode}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{t['sakura']}" stop-opacity="0"/>
-      <stop offset="20%" stop-color="{t['sakura']}" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="{t['sakura']}" stop-opacity="0.65"/>
-      <stop offset="80%" stop-color="{t['sakura']}" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="{t['sakura']}" stop-opacity="0"/>
+    <clipPath id="ft-clip-{mode}"><rect x="0" y="0" width="900" height="54"/></clipPath>
+    <linearGradient id="ft-mask-g-{mode}" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </linearGradient>
+    <mask id="ft-mask-{mode}">
+      <rect x="0" y="0" width="900" height="54" fill="url(#ft-mask-g-{mode})"/>
+    </mask>
   </defs>
   <style><![CDATA[
-    .sans {{ font-family: {FONT_SANS}; }}
-    .mono {{ font-family: {FONT_MONO}; }}
-    @keyframes driftWave {{ 0%{{transform:translateX(0px);}} 100%{{transform:translateX(-440px);}} }}
-    @keyframes floatPetal {{
-      0% {{ transform: translate(0px, 0px) rotate(0deg); opacity: 0; }}
-      20% {{ opacity: 0.7; }}
-      80% {{ opacity: 0.55; }}
-      100% {{ transform: translate(-48px, 34px) rotate(140deg); opacity: 0; }}
-    }}
-    .wave {{ animation: driftWave 16s linear infinite; }}
-    .p1 {{ animation: floatPetal 9s linear -2s infinite; }}
-    .p2 {{ animation: floatPetal 11s linear -6s infinite; }}
+    @keyframes ftL {{ 0%{{transform:translateX(0px);}} 100%{{transform:translateX(-450px);}} }}
+    @keyframes ftR {{ 0%{{transform:translateX(-450px);}} 100%{{transform:translateX(0px);}} }}
+    .fa {{ animation: ftL 26s linear infinite; }}
+    .fb {{ animation: ftR 34s linear infinite; }}
   ]]></style>
-  <rect x="0" y="0" width="880" height="72" fill="{t['page']}"/>
-  <g clip-path="url(#ft-clip-{mode})">
-    <path class="wave" d="{wave}" stroke="url(#ft-fade-{mode})" stroke-width="1.2" fill="none"/>
-    <g transform="translate(310, 10)"><path class="p1" d="M0,-4 C2.4,-3.6 3.6,-1 2.4,2 C1.5,3.6 0.6,4 0,2.7 C-0.6,4 -1.5,3.6 -2.4,2 C-3.6,-1 -2.4,-3.6 0,-4 Z" fill="{t['sakura']}"/></g>
-    <g transform="translate(610, 12)"><path class="p2" d="M0,-4 C2.4,-3.6 3.6,-1 2.4,2 C1.5,3.6 0.6,4 0,2.7 C-0.6,4 -1.5,3.6 -2.4,2 C-3.6,-1 -2.4,-3.6 0,-4 Z" fill="{t['sakura_soft']}"/></g>
+  <rect x="0" y="0" width="900" height="54" fill="{p['page']}"/>
+  <g clip-path="url(#ft-clip-{mode})" mask="url(#ft-mask-{mode})">
+    <path class="fa" d="{w1}" stroke="{p['accent']}" stroke-width="0.95" opacity="0.45" fill="none"/>
+    <path class="fb" d="{w2}" stroke="{p['wave_mid']}" stroke-width="0.85" opacity="0.35" fill="none"/>
+    <path class="fa" d="{w3}" stroke="{p['wave_lo']}" stroke-width="0.75" opacity="0.28" fill="none"/>
   </g>
-  <text x="440" y="52" text-anchor="middle" class="sans" font-size="12.5" fill="{t['ink_muted']}">谢谢来看我的主页，有好玩的项目欢迎随时交流。</text>
 </svg>
 '''
 
@@ -711,7 +634,7 @@ def sync_readme_blog_posts(posts: List[Dict[str, str]]) -> None:
         return
 
     lines = [
-        f'- `{p["date"]}` — [{p["title"]}]({p["link"]})'
+        f'| `{p["date"]}` | [{p["title"]}]({p["link"]}) |'
         for p in posts[:4]
     ]
     replacement = f"{start_tag}\n" + "\n".join(lines) + f"\n{end_tag}"
@@ -746,8 +669,8 @@ def main() -> None:
     outputs = {
         "hero-dark.svg": build_hero_svg("dark", data),
         "hero-light.svg": build_hero_svg("light", data),
-        "stats-dark.svg": build_stats_svg("dark", data),
-        "stats-light.svg": build_stats_svg("light", data),
+        "overview-dark.svg": build_overview_svg("dark", data),
+        "overview-light.svg": build_overview_svg("light", data),
         "footer-dark.svg": build_footer_svg("dark"),
         "footer-light.svg": build_footer_svg("light"),
     }
@@ -755,7 +678,7 @@ def main() -> None:
         (ASSETS_DIR / filename).write_text(svg_content, encoding="utf-8")
 
     sync_readme_blog_posts(posts)
-    print(f"[ok] Generated {len(outputs)} clean handcrafted SVGs in {ASSETS_DIR}")
+    print(f"[ok] Generated {len(outputs)} architectural monochrome SVGs in {ASSETS_DIR}")
     print(
         f"[ok] Stats: repos={data.get('public_repos')}, stars={data.get('stars')}, "
         f"contribs_year={data.get('contributions_year')}, csdn_views={csdn.get('views')}, "
