@@ -246,55 +246,60 @@ def truncate_display(text: str, max_px: float, font_size: float = 12.2) -> str:
 
 
 def palette(mode: str) -> Dict[str, Any]:
-    if mode == "dark":
-        return {
-            "page": "#0d1117",
-            "bg0": "#0c1017",
-            "bg1": "#111722",
-            "bg2": "#0e131b",
-            "card": "#0f141d",
-            "card_hi": "#141b27",
-            "border": "#232c3b",
-            "border_gold": "#3b4e6b",
-            "rule": "#1b2330",
-            "grid": "#171f2c",
-            "ink": "#f4f7fb",
-            "ink_mid": "#cbd5e1",
-            "ink_sub": "#8b97a8",
-            "ink_dim": "#5f6b7d",
-            "gold": "#60a5fa",       # Crisp glacier blue accent
-            "gold_hi": "#bfdbfe",    # Luminous ice silver-blue highlight
-            "gold_deep": "#3b6ea8",  # Restrained architectural steel blue
-            "silver": "#cbd5e1",
-            "steel": "#94a3b8",
-            "emerald": "#5eead4",
-            "sheen": "#ffffff",
-            "dial_colors": ["#60a5fa", "#e2e8f0", "#93c5fd", "#64748b", "#3b82f6"],
-        }
+    # Clean Porcelain White & Sakura Pink aesthetic across both GitHub themes
+    border_col = "#f3c6d8" if mode == "dark" else "#f5d0e0"
+    page_bg = "#0d1117" if mode == "dark" else "#ffffff"
     return {
-        "page": "#ffffff",
+        "page": page_bg,
         "bg0": "#ffffff",
-        "bg1": "#f8fafc",
-        "bg2": "#f8fafc",
+        "bg1": "#fff8fb",
+        "bg2": "#fff3f8",
         "card": "#ffffff",
-        "card_hi": "#f8fafc",
-        "border": "#e2e8f0",
-        "border_gold": "#cbd5e1",
-        "rule": "#eef2f6",
-        "grid": "#f1f5f9",
-        "ink": "#0f172a",
-        "ink_mid": "#334155",
-        "ink_sub": "#64748b",
-        "ink_dim": "#94a3b8",
-        "gold": "#2563eb",       # Crisp Swiss cobalt accent
-        "gold_hi": "#60a5fa",
-        "gold_deep": "#94a3b8",
-        "silver": "#334155",
-        "steel": "#64748b",
-        "emerald": "#0d9488",
-        "sheen": "#ffffff",
-        "dial_colors": ["#2563eb", "#0f172a", "#60a5fa", "#64748b", "#cbd5e1"],
+        "card_hi": "#fff9fc",
+        "border": border_col,
+        "border_gold": "#f49ac1",
+        "rule": "#fce7f1",
+        "grid": "#fdf0f6",
+        "ink": "#241b26",
+        "ink_mid": "#4c3e52",
+        "ink_sub": "#7a6980",
+        "ink_dim": "#a494aa",
+        "gold": "#ec4899",       # Vibrant clean sakura pink
+        "gold_hi": "#f9a8d4",    # Soft petal blush highlight
+        "gold_deep": "#f472b6",  # Medium sakura rose
+        "silver": "#d889b0",     # Dusty rose-silver for secondary CAD lines
+        "steel": "#f472b6",      # Sakura rose accent
+        "emerald": "#f472b6",    # Unified pink indicator dot
+        "sheen": "#fbcfe8",
+        "petal_1": "#f9a8d4",
+        "petal_2": "#f472b6",
+        "petal_3": "#fbcfe8",
+        "dial_colors": ["#ec4899", "#f472b6", "#f9a8d4", "#c08497", "#fde2ee"],
     }
+
+
+def build_falling_petals(
+    mode: str,
+    specs: List[Tuple[float, float, float, float, int]],
+    travel_y: float,
+    p: Dict[str, Any],
+    prefix: str,
+) -> str:
+    """Build smooth diagonally drifting & tumbling sakura petals (negative delays => active at t=0)."""
+    colors = [p["petal_1"], p["petal_2"], p["petal_3"]]
+    nodes = []
+    for i, (px, dur, delay, sc, ci) in enumerate(specs):
+        cls = f"{prefix}-pa" if i % 2 == 0 else f"{prefix}-pb"
+        col = colors[ci % len(colors)]
+        nodes.append(
+            f'<g transform="translate({px:.1f}, -16)">'
+            f'<g class="{cls}" style="animation-duration:{dur:.1f}s;animation-delay:{delay:.1f}s;">'
+            f'<path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 '
+            f'C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" '
+            f'fill="{col}" opacity="0.82" transform="scale({sc:.2f})"/>'
+            f"</g></g>"
+        )
+    return "\n      ".join(nodes)
 
 
 def corner_marks(x: float, y: float, w: float, h: float, col: str, length: float = 9.0) -> str:
@@ -334,6 +339,32 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
 
     # 72 precision degree ticks on outer rotating astrolabe ring (centered at 696, 152, r=104)
     ticks_svg = build_compass_ticks(696, 152, 104, 72, p["gold"], p["border"])
+
+    # 16 gracefully drifting sakura petals across the clean white & pink Hero
+    hero_petals = build_falling_petals(
+        mode,
+        [
+            (92, 10.6, -1.4, 1.05, 0),
+            (178, 13.8, -6.2, 0.72, 1),
+            (256, 9.8, -3.5, 0.92, 2),
+            (334, 14.4, -9.8, 0.68, 0),
+            (412, 11.2, -5.1, 1.12, 1),
+            (496, 12.8, -2.0, 0.80, 0),
+            (568, 10.2, -7.4, 0.96, 2),
+            (638, 14.0, -11.2, 0.70, 1),
+            (704, 11.6, -4.3, 1.02, 0),
+            (772, 12.4, -8.5, 0.86, 2),
+            (836, 9.6, -0.9, 1.08, 1),
+            (884, 13.2, -6.8, 0.76, 0),
+            (142, 15.2, -12.4, 0.62, 2),
+            (378, 13.4, -8.1, 0.74, 0),
+            (606, 14.8, -10.6, 0.66, 1),
+            (806, 11.0, -3.1, 0.90, 0),
+        ],
+        388.0,
+        p,
+        "hr",
+    )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" fill="none">
   <defs>
@@ -388,12 +419,28 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
     @keyframes pulseCore {{ 0%,100%{{opacity:0.65;transform:scale(0.95);}} 50%{{opacity:1;transform:scale(1.06);}} }}
     @keyframes borderSweep {{ 0%{{stroke-dashoffset:2500;}} 100%{{stroke-dashoffset:0;}} }}
     @keyframes statusBeat {{ 0%,100%{{opacity:0.45;}} 50%{{opacity:1;}} }}
+    @keyframes hrFallA {{
+      0% {{ transform: translate(0px, 0px) rotate(0deg) scaleX(1); opacity: 0; }}
+      10% {{ opacity: 0.92; }}
+      45% {{ transform: translate(-54px, 170px) rotate(145deg) scaleX(0.62); }}
+      88% {{ opacity: 0.82; }}
+      100% {{ transform: translate(-116px, 388px) rotate(310deg) scaleX(0.95); opacity: 0; }}
+    }}
+    @keyframes hrFallB {{
+      0% {{ transform: translate(0px, 0px) rotate(22deg) scaleX(0.85); opacity: 0; }}
+      12% {{ opacity: 0.88; }}
+      52% {{ transform: translate(-72px, 195px) rotate(-140deg) scaleX(0.55); }}
+      88% {{ opacity: 0.78; }}
+      100% {{ transform: translate(-138px, 388px) rotate(-295deg) scaleX(1); opacity: 0; }}
+    }}
     .dial-cw {{ transform-origin: 696px 152px; animation: spinCW 64s linear infinite; }}
     .dial-ccw {{ transform-origin: 696px 152px; animation: spinCCW 38s linear infinite; }}
     .core-rot {{ transform-origin: 696px 152px; animation: spinCW 22s linear infinite; }}
     .core-pulse {{ transform-origin: 696px 152px; animation: pulseCore 4.4s ease-in-out infinite; }}
     .frame-sweep {{ stroke-dasharray: 260 2240; animation: borderSweep 11s linear infinite; }}
     .beat {{ animation: statusBeat 3.2s ease-in-out infinite; }}
+    .hr-pa {{ animation: hrFallA 11s linear infinite; }}
+    .hr-pb {{ animation: hrFallB 13s linear infinite; }}
   ]]></style>
 
   <g clip-path="url(#hero-clip-{mode})">
@@ -403,6 +450,11 @@ def build_hero_svg(mode: str, data: Dict[str, Any]) -> str:
 
     <!-- Soft Champagne Radiance behind Armillary Sphere -->
     <circle cx="696" cy="152" r="158" fill="url(#astro-aura-{mode})"/>
+
+    <!-- Falling Sakura Petals Layer -->
+    <g>
+      {hero_petals}
+    </g>
 
     <!-- Precision Corner Registration Marks -->
     {corner_marks(18, 18, 864, 318, p['gold_deep'], 11)}
@@ -592,6 +644,19 @@ def build_exhibition_plate_svg(
     bw = round(max(66.0, measure_text_px(badge, 9.2) + 20.0), 1)
     bx = 418.0 - bw
 
+    # 3 subtle drifting sakura petals across each exhibition plate
+    plate_petals = build_falling_petals(
+        mode,
+        [
+            (180, 11.4, -2.2, 0.72, 0),
+            (310, 13.6, -7.8, 0.62, 2),
+            (416, 10.4, -4.6, 0.78, 1),
+        ],
+        242.0,
+        p,
+        f"pl{pid}",
+    )
+
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="442" height="216" viewBox="0 0 442 216" fill="none">
   <defs>
     <clipPath id="pl-clip-{pid}-{mode}"><rect x="1" y="1" width="440" height="214" rx="12"/></clipPath>
@@ -600,7 +665,7 @@ def build_exhibition_plate_svg(
       <stop offset="100%" stop-color="{p['card_hi']}"/>
     </linearGradient>
     <radialGradient id="pl-aura-{pid}-{mode}" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="{p['gold']}" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="{p['gold']}" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="{p['gold']}" stop-opacity="0"/>
     </radialGradient>
     <pattern id="pl-grid-{pid}-{mode}" width="20" height="20" patternUnits="userSpaceOnUse">
@@ -612,7 +677,21 @@ def build_exhibition_plate_svg(
     .sans {{ font-family: {FONT_SANS}; }}
     .mono {{ font-family: {FONT_MONO}; }}
     @keyframes cadBeat {{ 0%,100%{{opacity:0.4;}} 50%{{opacity:1;}} }}
+    @keyframes plFallA {{
+      0% {{ transform: translate(0px, 0px) rotate(0deg); opacity: 0; }}
+      14% {{ opacity: 0.78; }}
+      86% {{ opacity: 0.68; }}
+      100% {{ transform: translate(-68px, 242px) rotate(240deg); opacity: 0; }}
+    }}
+    @keyframes plFallB {{
+      0% {{ transform: translate(0px, 0px) rotate(20deg); opacity: 0; }}
+      14% {{ opacity: 0.72; }}
+      86% {{ opacity: 0.62; }}
+      100% {{ transform: translate(-84px, 242px) rotate(-220deg); opacity: 0; }}
+    }}
     .cad-beat {{ animation: cadBeat 2.8s ease-in-out infinite; }}
+    .pl{pid}-pa {{ animation: plFallA 11s linear infinite; }}
+    .pl{pid}-pb {{ animation: plFallB 13s linear infinite; }}
     {extra_css}
   ]]></style>
 
@@ -622,6 +701,7 @@ def build_exhibition_plate_svg(
     <rect x="278" y="0" width="164" height="216" fill="url(#pl-grid-{pid}-{mode})" opacity="0.85"/>
     <line x1="278" y1="16" x2="278" y2="200" stroke="{p['rule']}" stroke-width="1"/>
     <circle cx="360" cy="114" r="90" fill="url(#pl-aura-{pid}-{mode})"/>
+    <g>{plate_petals}</g>
 
     <!-- Top Golden Accent Bar & Corner Registration Marks -->
     <rect x="24" y="1" width="72" height="2.2" fill="{p['gold']}"/>
@@ -1143,6 +1223,19 @@ def build_divider_svg(mode: str) -> str:
 
 def build_footer_svg(mode: str) -> str:
     p = palette(mode)
+    ft_petals = build_falling_petals(
+        mode,
+        [
+            (126, 9.2, -1.8, 0.85, 0),
+            (284, 11.4, -5.6, 0.72, 2),
+            (462, 10.0, -3.2, 0.80, 1),
+            (658, 12.0, -7.4, 0.76, 0),
+            (814, 9.6, -4.1, 0.88, 1),
+        ],
+        136.0,
+        p,
+        "ft",
+    )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" fill="none">
   <defs>
     <clipPath id="ft-clip-{mode}"><rect x="1" y="1" width="898" height="110" rx="12"/></clipPath>
@@ -1159,17 +1252,33 @@ def build_footer_svg(mode: str) -> str:
   </defs>
   <style><![CDATA[
     .serif {{ font-family: {FONT_SERIF}; }}
+    .sans {{ font-family: {FONT_SANS}; }}
     .mono {{ font-family: {FONT_MONO}; }}
     @keyframes ftRotA {{ 0%{{transform:rotate(0deg);}} 100%{{transform:rotate(360deg);}} }}
     @keyframes ftRotB {{ 0%{{transform:rotate(360deg);}} 100%{{transform:rotate(0deg);}} }}
+    @keyframes ftFallA {{
+      0% {{ transform: translate(0px, 0px) rotate(0deg); opacity: 0; }}
+      15% {{ opacity: 0.85; }}
+      85% {{ opacity: 0.72; }}
+      100% {{ transform: translate(-52px, 136px) rotate(190deg); opacity: 0; }}
+    }}
+    @keyframes ftFallB {{
+      0% {{ transform: translate(0px, 0px) rotate(15deg); opacity: 0; }}
+      15% {{ opacity: 0.82; }}
+      85% {{ opacity: 0.68; }}
+      100% {{ transform: translate(-64px, 136px) rotate(-180deg); opacity: 0; }}
+    }}
     .ft-arc-a {{ transform-origin: 450px 320px; animation: ftRotA 90s linear infinite; }}
     .ft-arc-b {{ transform-origin: 450px 320px; animation: ftRotB 120s linear infinite; }}
+    .ft-pa {{ animation: ftFallA 9.6s linear infinite; }}
+    .ft-pb {{ animation: ftFallB 11.2s linear infinite; }}
   ]]></style>
   <g clip-path="url(#ft-clip-{mode})">
     <rect x="0" y="0" width="900" height="112" fill="url(#ft-bg-{mode})"/>
     <!-- Slow Rotating Celestial Horizon Arcs -->
     <circle class="ft-arc-a" cx="450" cy="320" r="286" stroke="{p['border_gold']}" stroke-width="1" stroke-dasharray="28 14 6 14" opacity="0.55"/>
     <circle class="ft-arc-b" cx="450" cy="320" r="256" stroke="{p['gold']}" stroke-width="0.9" stroke-dasharray="16 20" opacity="0.38"/>
+    <g>{ft_petals}</g>
     {corner_marks(14, 14, 872, 84, p['border_gold'], 7)}
 
     <text x="450" y="48" text-anchor="middle" class="sans" font-size="17.5" font-weight="700" letter-spacing="3.8" fill="url(#ft-gold-{mode})">KEEP CODING  ·  KEEP CURIOUS</text>

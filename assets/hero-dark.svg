@@ -4,41 +4,41 @@
       <rect x="1" y="1" width="898" height="352" rx="14"/>
     </clipPath>
     <linearGradient id="hero-bg-dark" x1="0" y1="0" x2="900" y2="354" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0c1017"/>
-      <stop offset="58%" stop-color="#111722"/>
-      <stop offset="100%" stop-color="#0e131b"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#fff8fb"/>
+      <stop offset="100%" stop-color="#fff3f8"/>
     </linearGradient>
     <!-- Clean Platinum-to-Ice-Blue Minimalist Title Gradient -->
     <linearGradient id="gold-metal-dark" x1="48" y1="90" x2="460" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f4f7fb"/>
-      <stop offset="40%" stop-color="#60a5fa">
+      <stop offset="0%" stop-color="#241b26"/>
+      <stop offset="40%" stop-color="#ec4899">
         <animate attributeName="offset" values="0.15;0.85;0.15" dur="8.5s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="75%" stop-color="#f4f7fb"/>
-      <stop offset="100%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#241b26"/>
+      <stop offset="100%" stop-color="#d889b0"/>
     </linearGradient>
     <linearGradient id="gold-rule-dark" x1="48" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.95"/>
-      <stop offset="65%" stop-color="#bfdbfe" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#f9a8d4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="frame-glint-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#bfdbfe" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f9a8d4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="astro-aura-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.26"/>
-      <stop offset="52%" stop-color="#60a5fa" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.26"/>
+      <stop offset="52%" stop-color="#ec4899" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="core-glow-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#60a5fa" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ec4899" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </radialGradient>
     <pattern id="eng-grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32,0 L0,0 0,32" stroke="#171f2c" stroke-width="0.7" fill="none"/>
+      <path d="M32,0 L0,0 0,32" stroke="#fdf0f6" stroke-width="0.7" fill="none"/>
     </pattern>
   </defs>
 
@@ -51,12 +51,28 @@
     @keyframes pulseCore { 0%,100%{opacity:0.65;transform:scale(0.95);} 50%{opacity:1;transform:scale(1.06);} }
     @keyframes borderSweep { 0%{stroke-dashoffset:2500;} 100%{stroke-dashoffset:0;} }
     @keyframes statusBeat { 0%,100%{opacity:0.45;} 50%{opacity:1;} }
+    @keyframes hrFallA {
+      0% { transform: translate(0px, 0px) rotate(0deg) scaleX(1); opacity: 0; }
+      10% { opacity: 0.92; }
+      45% { transform: translate(-54px, 170px) rotate(145deg) scaleX(0.62); }
+      88% { opacity: 0.82; }
+      100% { transform: translate(-116px, 388px) rotate(310deg) scaleX(0.95); opacity: 0; }
+    }
+    @keyframes hrFallB {
+      0% { transform: translate(0px, 0px) rotate(22deg) scaleX(0.85); opacity: 0; }
+      12% { opacity: 0.88; }
+      52% { transform: translate(-72px, 195px) rotate(-140deg) scaleX(0.55); }
+      88% { opacity: 0.78; }
+      100% { transform: translate(-138px, 388px) rotate(-295deg) scaleX(1); opacity: 0; }
+    }
     .dial-cw { transform-origin: 696px 152px; animation: spinCW 64s linear infinite; }
     .dial-ccw { transform-origin: 696px 152px; animation: spinCCW 38s linear infinite; }
     .core-rot { transform-origin: 696px 152px; animation: spinCW 22s linear infinite; }
     .core-pulse { transform-origin: 696px 152px; animation: pulseCore 4.4s ease-in-out infinite; }
     .frame-sweep { stroke-dasharray: 260 2240; animation: borderSweep 11s linear infinite; }
     .beat { animation: statusBeat 3.2s ease-in-out infinite; }
+    .hr-pa { animation: hrFallA 11s linear infinite; }
+    .hr-pb { animation: hrFallB 13s linear infinite; }
   ]]></style>
 
   <g clip-path="url(#hero-clip-dark)">
@@ -67,124 +83,144 @@
     <!-- Soft Champagne Radiance behind Armillary Sphere -->
     <circle cx="696" cy="152" r="158" fill="url(#astro-aura-dark)"/>
 
+    <!-- Falling Sakura Petals Layer -->
+    <g>
+      <g transform="translate(92.0, -16)"><g class="hr-pa" style="animation-duration:10.6s;animation-delay:-1.4s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(1.05)"/></g></g>
+      <g transform="translate(178.0, -16)"><g class="hr-pb" style="animation-duration:13.8s;animation-delay:-6.2s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(0.72)"/></g></g>
+      <g transform="translate(256.0, -16)"><g class="hr-pa" style="animation-duration:9.8s;animation-delay:-3.5s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.92)"/></g></g>
+      <g transform="translate(334.0, -16)"><g class="hr-pb" style="animation-duration:14.4s;animation-delay:-9.8s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.68)"/></g></g>
+      <g transform="translate(412.0, -16)"><g class="hr-pa" style="animation-duration:11.2s;animation-delay:-5.1s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(1.12)"/></g></g>
+      <g transform="translate(496.0, -16)"><g class="hr-pb" style="animation-duration:12.8s;animation-delay:-2.0s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.80)"/></g></g>
+      <g transform="translate(568.0, -16)"><g class="hr-pa" style="animation-duration:10.2s;animation-delay:-7.4s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.96)"/></g></g>
+      <g transform="translate(638.0, -16)"><g class="hr-pb" style="animation-duration:14.0s;animation-delay:-11.2s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(0.70)"/></g></g>
+      <g transform="translate(704.0, -16)"><g class="hr-pa" style="animation-duration:11.6s;animation-delay:-4.3s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(1.02)"/></g></g>
+      <g transform="translate(772.0, -16)"><g class="hr-pb" style="animation-duration:12.4s;animation-delay:-8.5s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.86)"/></g></g>
+      <g transform="translate(836.0, -16)"><g class="hr-pa" style="animation-duration:9.6s;animation-delay:-0.9s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(1.08)"/></g></g>
+      <g transform="translate(884.0, -16)"><g class="hr-pb" style="animation-duration:13.2s;animation-delay:-6.8s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.76)"/></g></g>
+      <g transform="translate(142.0, -16)"><g class="hr-pa" style="animation-duration:15.2s;animation-delay:-12.4s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.62)"/></g></g>
+      <g transform="translate(378.0, -16)"><g class="hr-pb" style="animation-duration:13.4s;animation-delay:-8.1s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.74)"/></g></g>
+      <g transform="translate(606.0, -16)"><g class="hr-pa" style="animation-duration:14.8s;animation-delay:-10.6s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(0.66)"/></g></g>
+      <g transform="translate(806.0, -16)"><g class="hr-pb" style="animation-duration:11.0s;animation-delay:-3.1s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.90)"/></g></g>
+    </g>
+
     <!-- Precision Corner Registration Marks -->
-    <path d="M18.0,29.0 V18.0 H29.0 M871.0,18.0 H882.0 V29.0 M882.0,325.0 V336.0 H871.0 M29.0,336.0 H18.0 V325.0" stroke="#3b6ea8" stroke-width="1.2" fill="none" opacity="0.72"/>
+    <path d="M18.0,29.0 V18.0 H29.0 M871.0,18.0 H882.0 V29.0 M882.0,325.0 V336.0 H871.0 M29.0,336.0 H18.0 V325.0" stroke="#f472b6" stroke-width="1.2" fill="none" opacity="0.72"/>
 
     <!-- RIGHT CENTERPIECE: Animated 3D Precision Celestial Armillary Sphere -->
     <g>
       <!-- Static Crosshair Axes -->
-      <line x1="564" y1="152" x2="828" y2="152" stroke="#232c3b" stroke-width="0.8" stroke-dasharray="3 5"/>
-      <line x1="696" y1="26" x2="696" y2="278" stroke="#232c3b" stroke-width="0.8" stroke-dasharray="3 5"/>
+      <line x1="564" y1="152" x2="828" y2="152" stroke="#f3c6d8" stroke-width="0.8" stroke-dasharray="3 5"/>
+      <line x1="696" y1="26" x2="696" y2="278" stroke="#f3c6d8" stroke-width="0.8" stroke-dasharray="3 5"/>
 
       <!-- Outer Rotating Graduated Degree Compass -->
       <g class="dial-cw">
-        <circle cx="696" cy="152" r="108" stroke="#3b4e6b" stroke-width="1" stroke-dasharray="16 6 4 6"/>
-        <circle cx="696" cy="152" r="104" stroke="#232c3b" stroke-width="0.8"/>
-        <line x1="793.0" y1="152.0" x2="800.0" y2="152.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="796.1" y1="160.8" x2="799.6" y2="161.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="795.0" y1="169.5" x2="798.4" y2="170.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="793.1" y1="178.0" x2="796.5" y2="178.9" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="790.4" y1="186.4" x2="793.7" y2="187.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="787.1" y1="194.5" x2="790.3" y2="196.0" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="780.0" y1="200.5" x2="786.1" y2="204.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="778.3" y1="209.6" x2="781.2" y2="211.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="773.0" y1="216.6" x2="775.7" y2="218.8" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="767.1" y1="223.1" x2="769.5" y2="225.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="760.6" y1="229.0" x2="762.8" y2="231.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="753.6" y1="234.3" x2="755.7" y2="237.2" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="744.5" y1="236.0" x2="748.0" y2="242.1" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="738.5" y1="243.1" x2="740.0" y2="246.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="730.4" y1="246.4" x2="731.6" y2="249.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="722.0" y1="249.1" x2="722.9" y2="252.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="713.5" y1="251.0" x2="714.1" y2="254.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="704.8" y1="252.1" x2="705.1" y2="255.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="696.0" y1="249.0" x2="696.0" y2="256.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="687.2" y1="252.1" x2="686.9" y2="255.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="678.5" y1="251.0" x2="677.9" y2="254.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="670.0" y1="249.1" x2="669.1" y2="252.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="661.6" y1="246.4" x2="660.4" y2="249.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="653.5" y1="243.1" x2="652.0" y2="246.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="647.5" y1="236.0" x2="644.0" y2="242.1" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="638.4" y1="234.3" x2="636.3" y2="237.2" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="631.4" y1="229.0" x2="629.2" y2="231.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="624.9" y1="223.1" x2="622.5" y2="225.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="619.0" y1="216.6" x2="616.3" y2="218.8" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="613.7" y1="209.6" x2="610.8" y2="211.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="612.0" y1="200.5" x2="605.9" y2="204.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="604.9" y1="194.5" x2="601.7" y2="196.0" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="601.6" y1="186.4" x2="598.3" y2="187.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="598.9" y1="178.0" x2="595.5" y2="178.9" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="597.0" y1="169.5" x2="593.6" y2="170.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="595.9" y1="160.8" x2="592.4" y2="161.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="599.0" y1="152.0" x2="592.0" y2="152.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="595.9" y1="143.2" x2="592.4" y2="142.9" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="597.0" y1="134.5" x2="593.6" y2="133.9" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="598.9" y1="126.0" x2="595.5" y2="125.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="601.6" y1="117.6" x2="598.3" y2="116.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="604.9" y1="109.5" x2="601.7" y2="108.0" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="612.0" y1="103.5" x2="605.9" y2="100.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="613.7" y1="94.4" x2="610.8" y2="92.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="619.0" y1="87.4" x2="616.3" y2="85.2" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="624.9" y1="80.9" x2="622.5" y2="78.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="631.4" y1="75.0" x2="629.2" y2="72.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="638.4" y1="69.7" x2="636.3" y2="66.8" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="647.5" y1="68.0" x2="644.0" y2="61.9" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="653.5" y1="60.9" x2="652.0" y2="57.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="661.6" y1="57.6" x2="660.4" y2="54.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="670.0" y1="54.9" x2="669.1" y2="51.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="678.5" y1="53.0" x2="677.9" y2="49.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="687.2" y1="51.9" x2="686.9" y2="48.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="696.0" y1="55.0" x2="696.0" y2="48.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="704.8" y1="51.9" x2="705.1" y2="48.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="713.5" y1="53.0" x2="714.1" y2="49.6" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="722.0" y1="54.9" x2="722.9" y2="51.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="730.4" y1="57.6" x2="731.6" y2="54.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="738.5" y1="60.9" x2="740.0" y2="57.7" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="744.5" y1="68.0" x2="748.0" y2="61.9" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="753.6" y1="69.7" x2="755.7" y2="66.8" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="760.6" y1="75.0" x2="762.8" y2="72.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="767.1" y1="80.9" x2="769.5" y2="78.5" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="773.0" y1="87.4" x2="775.7" y2="85.2" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="778.3" y1="94.4" x2="781.2" y2="92.3" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="780.0" y1="103.5" x2="786.1" y2="100.0" stroke="#60a5fa" stroke-width="1.2"/>
-      <line x1="787.1" y1="109.5" x2="790.3" y2="108.0" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="790.4" y1="117.6" x2="793.7" y2="116.4" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="793.1" y1="126.0" x2="796.5" y2="125.1" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="795.0" y1="134.5" x2="798.4" y2="133.9" stroke="#232c3b" stroke-width="0.7"/>
-      <line x1="796.1" y1="143.2" x2="799.6" y2="142.9" stroke="#232c3b" stroke-width="0.7"/>
-        <text x="696" y="38" text-anchor="middle" class="mono" font-size="8.0" fill="#60a5fa">000°</text>
-        <text x="812" y="155" text-anchor="start" class="mono" font-size="8.0" fill="#5f6b7d">090°</text>
-        <text x="696" y="272" text-anchor="middle" class="mono" font-size="8.0" fill="#5f6b7d">180°</text>
-        <text x="580" y="155" text-anchor="end" class="mono" font-size="8.0" fill="#5f6b7d">270°</text>
+        <circle cx="696" cy="152" r="108" stroke="#f49ac1" stroke-width="1" stroke-dasharray="16 6 4 6"/>
+        <circle cx="696" cy="152" r="104" stroke="#f3c6d8" stroke-width="0.8"/>
+        <line x1="793.0" y1="152.0" x2="800.0" y2="152.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="796.1" y1="160.8" x2="799.6" y2="161.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="795.0" y1="169.5" x2="798.4" y2="170.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="793.1" y1="178.0" x2="796.5" y2="178.9" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="790.4" y1="186.4" x2="793.7" y2="187.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="787.1" y1="194.5" x2="790.3" y2="196.0" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="780.0" y1="200.5" x2="786.1" y2="204.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="778.3" y1="209.6" x2="781.2" y2="211.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="773.0" y1="216.6" x2="775.7" y2="218.8" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="767.1" y1="223.1" x2="769.5" y2="225.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="760.6" y1="229.0" x2="762.8" y2="231.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="753.6" y1="234.3" x2="755.7" y2="237.2" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="744.5" y1="236.0" x2="748.0" y2="242.1" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="738.5" y1="243.1" x2="740.0" y2="246.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="730.4" y1="246.4" x2="731.6" y2="249.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="722.0" y1="249.1" x2="722.9" y2="252.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="713.5" y1="251.0" x2="714.1" y2="254.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="704.8" y1="252.1" x2="705.1" y2="255.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="696.0" y1="249.0" x2="696.0" y2="256.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="687.2" y1="252.1" x2="686.9" y2="255.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="678.5" y1="251.0" x2="677.9" y2="254.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="670.0" y1="249.1" x2="669.1" y2="252.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="661.6" y1="246.4" x2="660.4" y2="249.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="653.5" y1="243.1" x2="652.0" y2="246.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="647.5" y1="236.0" x2="644.0" y2="242.1" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="638.4" y1="234.3" x2="636.3" y2="237.2" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="631.4" y1="229.0" x2="629.2" y2="231.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="624.9" y1="223.1" x2="622.5" y2="225.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="619.0" y1="216.6" x2="616.3" y2="218.8" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="613.7" y1="209.6" x2="610.8" y2="211.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="612.0" y1="200.5" x2="605.9" y2="204.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="604.9" y1="194.5" x2="601.7" y2="196.0" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="601.6" y1="186.4" x2="598.3" y2="187.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="598.9" y1="178.0" x2="595.5" y2="178.9" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="597.0" y1="169.5" x2="593.6" y2="170.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="595.9" y1="160.8" x2="592.4" y2="161.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="599.0" y1="152.0" x2="592.0" y2="152.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="595.9" y1="143.2" x2="592.4" y2="142.9" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="597.0" y1="134.5" x2="593.6" y2="133.9" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="598.9" y1="126.0" x2="595.5" y2="125.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="601.6" y1="117.6" x2="598.3" y2="116.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="604.9" y1="109.5" x2="601.7" y2="108.0" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="612.0" y1="103.5" x2="605.9" y2="100.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="613.7" y1="94.4" x2="610.8" y2="92.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="619.0" y1="87.4" x2="616.3" y2="85.2" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="624.9" y1="80.9" x2="622.5" y2="78.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="631.4" y1="75.0" x2="629.2" y2="72.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="638.4" y1="69.7" x2="636.3" y2="66.8" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="647.5" y1="68.0" x2="644.0" y2="61.9" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="653.5" y1="60.9" x2="652.0" y2="57.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="661.6" y1="57.6" x2="660.4" y2="54.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="670.0" y1="54.9" x2="669.1" y2="51.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="678.5" y1="53.0" x2="677.9" y2="49.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="687.2" y1="51.9" x2="686.9" y2="48.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="696.0" y1="55.0" x2="696.0" y2="48.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="704.8" y1="51.9" x2="705.1" y2="48.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="713.5" y1="53.0" x2="714.1" y2="49.6" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="722.0" y1="54.9" x2="722.9" y2="51.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="730.4" y1="57.6" x2="731.6" y2="54.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="738.5" y1="60.9" x2="740.0" y2="57.7" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="744.5" y1="68.0" x2="748.0" y2="61.9" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="753.6" y1="69.7" x2="755.7" y2="66.8" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="760.6" y1="75.0" x2="762.8" y2="72.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="767.1" y1="80.9" x2="769.5" y2="78.5" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="773.0" y1="87.4" x2="775.7" y2="85.2" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="778.3" y1="94.4" x2="781.2" y2="92.3" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="780.0" y1="103.5" x2="786.1" y2="100.0" stroke="#ec4899" stroke-width="1.2"/>
+      <line x1="787.1" y1="109.5" x2="790.3" y2="108.0" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="790.4" y1="117.6" x2="793.7" y2="116.4" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="793.1" y1="126.0" x2="796.5" y2="125.1" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="795.0" y1="134.5" x2="798.4" y2="133.9" stroke="#f3c6d8" stroke-width="0.7"/>
+      <line x1="796.1" y1="143.2" x2="799.6" y2="142.9" stroke="#f3c6d8" stroke-width="0.7"/>
+        <text x="696" y="38" text-anchor="middle" class="mono" font-size="8.0" fill="#ec4899">000°</text>
+        <text x="812" y="155" text-anchor="start" class="mono" font-size="8.0" fill="#a494aa">090°</text>
+        <text x="696" y="272" text-anchor="middle" class="mono" font-size="8.0" fill="#a494aa">180°</text>
+        <text x="580" y="155" text-anchor="end" class="mono" font-size="8.0" fill="#a494aa">270°</text>
       </g>
 
       <!-- Counter-Rotating Precision Inner Calibration Ring -->
       <g class="dial-ccw">
-        <circle cx="696" cy="152" r="85" stroke="#60a5fa" stroke-opacity="0.44" stroke-width="1.2" stroke-dasharray="68 24 28 24"/>
-        <circle cx="696" cy="67" r="2.8" fill="#bfdbfe"/>
-        <circle cx="696" cy="237" r="2.2" fill="#cbd5e1"/>
+        <circle cx="696" cy="152" r="85" stroke="#ec4899" stroke-opacity="0.44" stroke-width="1.2" stroke-dasharray="68 24 28 24"/>
+        <circle cx="696" cy="67" r="2.8" fill="#f9a8d4"/>
+        <circle cx="696" cy="237" r="2.2" fill="#d889b0"/>
       </g>
 
       <!-- Three 3D-Tilted Intersecting Golden/Platinum Orbits with Live Orbiting Nodes -->
       <g transform="translate(696, 152)">
         <!-- Orbit 1 (Brushed Gold) -->
         <g transform="rotate(-24)">
-          <ellipse rx="90" ry="34" stroke="#60a5fa" stroke-opacity="0.74" stroke-width="1.35"/>
-          <circle r="3.8" fill="#bfdbfe">
+          <ellipse rx="90" ry="34" stroke="#ec4899" stroke-opacity="0.74" stroke-width="1.35"/>
+          <circle r="3.8" fill="#f9a8d4">
             <animateMotion dur="8.4s" repeatCount="indefinite" path="M-90,0 A90,34 0 1,0 90,0 A90,34 0 1,0 -90,0"/>
           </circle>
         </g>
         <!-- Orbit 2 (Titanium Silver) -->
         <g transform="rotate(34)">
-          <ellipse rx="86" ry="30" stroke="#cbd5e1" stroke-opacity="0.60" stroke-width="1.2"/>
-          <circle r="3.4" fill="#cbd5e1">
+          <ellipse rx="86" ry="30" stroke="#d889b0" stroke-opacity="0.60" stroke-width="1.2"/>
+          <circle r="3.4" fill="#d889b0">
             <animateMotion dur="11.2s" repeatCount="indefinite" path="M86,0 A86,30 0 1,0 -86,0 A86,30 0 1,0 86,0"/>
           </circle>
         </g>
         <!-- Orbit 3 (Steel Blue Whisper) -->
         <g transform="rotate(82)">
-          <ellipse rx="82" ry="27" stroke="#94a3b8" stroke-opacity="0.54" stroke-width="1.1"/>
-          <circle r="3.0" fill="#60a5fa">
+          <ellipse rx="82" ry="27" stroke="#f472b6" stroke-opacity="0.54" stroke-width="1.1"/>
+          <circle r="3.0" fill="#ec4899">
             <animateMotion dur="9.6s" repeatCount="indefinite" path="M-82,0 A82,27 0 1,0 82,0 A82,27 0 1,0 -82,0"/>
           </circle>
         </g>
@@ -192,48 +228,48 @@
 
       <!-- Central Rotating Wireframe Geodesic Core -->
       <g class="core-rot">
-        <polygon points="696,118 725,135 725,169 696,186 667,169 667,135" stroke="#60a5fa" stroke-opacity="0.68" stroke-width="1.1" fill="#60a5fa" fill-opacity="0.05"/>
-        <polygon points="696,127 717,152 696,177 675,152" stroke="#cbd5e1" stroke-opacity="0.58" stroke-width="1" fill="none"/>
+        <polygon points="696,118 725,135 725,169 696,186 667,169 667,135" stroke="#ec4899" stroke-opacity="0.68" stroke-width="1.1" fill="#ec4899" fill-opacity="0.05"/>
+        <polygon points="696,127 717,152 696,177 675,152" stroke="#d889b0" stroke-opacity="0.58" stroke-width="1" fill="none"/>
       </g>
       <circle class="core-pulse" cx="696" cy="152" r="16" fill="url(#core-glow-dark)"/>
-      <circle cx="696" cy="152" r="4.4" fill="#bfdbfe"/>
+      <circle cx="696" cy="152" r="4.4" fill="#f9a8d4"/>
     </g>
 
     <!-- LEFT COMPOSITION: Engraved Prestige Typography -->
-    <circle class="beat" cx="54" cy="52" r="3" fill="#60a5fa"/>
-    <text x="67" y="56" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#60a5fa">ENGINEERING  &amp;  DIGITAL  SYSTEMS</text>
+    <circle class="beat" cx="54" cy="52" r="3" fill="#ec4899"/>
+    <text x="67" y="56" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4" fill="#ec4899">ENGINEERING  &amp;  DIGITAL  SYSTEMS</text>
 
     <!-- Clean Modern Architectural Wordmark -->
     <text x="48" y="132" class="sans" font-size="56" font-weight="800" letter-spacing="2.2" fill="url(#gold-metal-dark)">SAKURAJH</text>
 
     <!-- Engraved CN Signature + Hairline Divider -->
-    <text x="50" y="168" class="sans" font-size="20" font-weight="600" letter-spacing="1.2" fill="#f4f7fb">小赵</text>
-    <line x1="106" y1="161" x2="132" y2="161" stroke="#60a5fa" stroke-width="1.2"/>
-    <text x="144" y="167" class="mono" font-size="11.5" letter-spacing="1.2" fill="#8b97a8">XI'AN  ·  EST. 2017</text>
+    <text x="50" y="168" class="sans" font-size="20" font-weight="600" letter-spacing="1.2" fill="#241b26">小赵</text>
+    <line x1="106" y1="161" x2="132" y2="161" stroke="#ec4899" stroke-width="1.2"/>
+    <text x="144" y="167" class="mono" font-size="11.5" letter-spacing="1.2" fill="#7a6980">XI'AN  ·  EST. 2017</text>
 
     <!-- Brushed Metallic Accent Hairline -->
     <rect x="48" y="185" width="320" height="1.2" fill="url(#gold-rule-dark)"/>
 
     <!-- Composed Positioning & Epigraph -->
-    <text x="48" y="218" class="sans" font-size="15.0" font-weight="500" letter-spacing="0.4" fill="#cbd5e1">三维数字孪生  ·  科学计算工程  ·  全栈与嵌入式系统</text>
-    <text x="48" y="248" class="serif" font-size="13.8" font-style="italic" fill="#8b97a8">「不必仰望别人，自己亦是风景」</text>
+    <text x="48" y="218" class="sans" font-size="15.0" font-weight="500" letter-spacing="0.4" fill="#4c3e52">三维数字孪生  ·  科学计算工程  ·  全栈与嵌入式系统</text>
+    <text x="48" y="248" class="serif" font-size="13.8" font-style="italic" fill="#7a6980">「不必仰望别人，自己亦是风景」</text>
 
     <!-- Bottom Engraved Precision Chassis Spec Bar -->
-    <line x1="48" y1="286" x2="852" y2="286" stroke="#1b2330" stroke-width="1"/>
+    <line x1="48" y1="286" x2="852" y2="286" stroke="#fce7f1" stroke-width="1"/>
     <g class="mono" font-size="10.5" letter-spacing="1.0">
-      <text x="48" y="313" fill="#60a5fa">PORTAL</text>
-      <text x="106" y="313" fill="#cbd5e1">sakurajh.xyz</text>
-      <text x="218" y="313" fill="#3b4e6b">|</text>
-      <text x="236" y="313" fill="#60a5fa">JOURNAL</text>
-      <text x="302" y="313" fill="#cbd5e1">sakura.work.gd</text>
-      <text x="424" y="313" fill="#3b4e6b">|</text>
-      <text x="442" y="313" fill="#60a5fa">INDEX</text>
-      <text x="492" y="313" fill="#8b97a8">24 REPOS · ★ 16 · CSDN 55.7k+</text>
-      <text x="852" y="313" text-anchor="end" fill="#5f6b7d">UTC+8  ·  LIVE</text>
+      <text x="48" y="313" fill="#ec4899">PORTAL</text>
+      <text x="106" y="313" fill="#4c3e52">sakurajh.xyz</text>
+      <text x="218" y="313" fill="#f49ac1">|</text>
+      <text x="236" y="313" fill="#ec4899">JOURNAL</text>
+      <text x="302" y="313" fill="#4c3e52">sakura.work.gd</text>
+      <text x="424" y="313" fill="#f49ac1">|</text>
+      <text x="442" y="313" fill="#ec4899">INDEX</text>
+      <text x="492" y="313" fill="#7a6980">24 REPOS · ★ 16 · CSDN 55.7k+</text>
+      <text x="852" y="313" text-anchor="end" fill="#a494aa">UTC+8  ·  LIVE</text>
     </g>
   </g>
 
   <!-- Crisp Static Metallic Frame + Slow Golden Glint Sweep -->
-  <rect x="1" y="1" width="898" height="352" rx="14" stroke="#232c3b" stroke-width="1.1"/>
+  <rect x="1" y="1" width="898" height="352" rx="14" stroke="#f3c6d8" stroke-width="1.1"/>
   <rect class="frame-sweep" x="1" y="1" width="898" height="352" rx="14" stroke="url(#frame-glint-dark)" stroke-width="1.5"/>
 </svg>

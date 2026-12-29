@@ -3,14 +3,14 @@
     <clipPath id="pl-clip-vision-light"><rect x="1" y="1" width="440" height="214" rx="12"/></clipPath>
     <linearGradient id="pl-bg-vision-light" x1="0" y1="0" x2="442" y2="216" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#fff9fc"/>
     </linearGradient>
     <radialGradient id="pl-aura-vision-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </radialGradient>
     <pattern id="pl-grid-vision-light" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20,0 L0,0 0,20" stroke="#f1f5f9" stroke-width="0.6" fill="none"/>
+      <path d="M20,0 L0,0 0,20" stroke="#fdf0f6" stroke-width="0.6" fill="none"/>
     </pattern>
   </defs>
   <style><![CDATA[
@@ -18,7 +18,21 @@
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     @keyframes cadBeat { 0%,100%{opacity:0.4;} 50%{opacity:1;} }
+    @keyframes plFallA {
+      0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      14% { opacity: 0.78; }
+      86% { opacity: 0.68; }
+      100% { transform: translate(-68px, 242px) rotate(240deg); opacity: 0; }
+    }
+    @keyframes plFallB {
+      0% { transform: translate(0px, 0px) rotate(20deg); opacity: 0; }
+      14% { opacity: 0.72; }
+      86% { opacity: 0.62; }
+      100% { transform: translate(-84px, 242px) rotate(-220deg); opacity: 0; }
+    }
     .cad-beat { animation: cadBeat 2.8s ease-in-out infinite; }
+    .plvision-pa { animation: plFallA 11s linear infinite; }
+    .plvision-pb { animation: plFallB 13s linear infinite; }
     
       @keyframes irisSpin { 0%{transform:rotate(0deg);} 100%{transform:rotate(360deg);} }
       .iris-rot { animation: irisSpin 24s linear infinite; }
@@ -29,53 +43,56 @@
     <rect x="0" y="0" width="442" height="216" fill="url(#pl-bg-vision-light)"/>
     <!-- Precision CAD Drafting Grid on Right Artwork Bay -->
     <rect x="278" y="0" width="164" height="216" fill="url(#pl-grid-vision-light)" opacity="0.85"/>
-    <line x1="278" y1="16" x2="278" y2="200" stroke="#eef2f6" stroke-width="1"/>
+    <line x1="278" y1="16" x2="278" y2="200" stroke="#fce7f1" stroke-width="1"/>
     <circle cx="360" cy="114" r="90" fill="url(#pl-aura-vision-light)"/>
+    <g><g transform="translate(180.0, -16)"><g class="plvision-pa" style="animation-duration:11.4s;animation-delay:-2.2s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.72)"/></g></g>
+      <g transform="translate(310.0, -16)"><g class="plvision-pb" style="animation-duration:13.6s;animation-delay:-7.8s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.62)"/></g></g>
+      <g transform="translate(416.0, -16)"><g class="plvision-pa" style="animation-duration:10.4s;animation-delay:-4.6s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(0.78)"/></g></g></g>
 
     <!-- Top Golden Accent Bar & Corner Registration Marks -->
-    <rect x="24" y="1" width="72" height="2.2" fill="#2563eb"/>
-    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#cbd5e1" stroke-width="1.2" fill="none" opacity="0.72"/>
+    <rect x="24" y="1" width="72" height="2.2" fill="#ec4899"/>
+    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#f49ac1" stroke-width="1.2" fill="none" opacity="0.72"/>
 
     <!-- Header Index & Status -->
-    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#2563eb">PLATE IV · AI &amp; PHOTOGRAPHY</text>
-    <rect x="336.9" y="19" width="81.1" height="20" rx="4" fill="#2563eb" fill-opacity="0.12" stroke="#cbd5e1" stroke-width="0.9"/>
-    <text x="377.4" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#2563eb">DEMO LIVE ↗</text>
+    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#ec4899">PLATE IV · AI &amp; PHOTOGRAPHY</text>
+    <rect x="336.9" y="19" width="81.1" height="20" rx="4" fill="#ec4899" fill-opacity="0.12" stroke="#f49ac1" stroke-width="0.9"/>
+    <text x="377.4" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#ec4899">DEMO LIVE ↗</text>
 
     <!-- Editorial Title & Copy -->
-    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#0f172a">情绪识别教学 &amp; 胶片旅记</text>
-    <line x1="24" y1="84" x2="110" y2="84" stroke="#cbd5e1" stroke-width="0.9" opacity="0.7"/>
-    <text x="24" y="109" class="sans" font-size="12.2" fill="#334155">FastAPI + OpenCV 实时情绪识别与学情分析</text>
-    <text x="24" y="130" class="sans" font-size="12.0" fill="#64748b">复古胶片摄影日志 + Supabase 互动足迹地图</text>
+    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#241b26">情绪识别教学 &amp; 胶片旅记</text>
+    <line x1="24" y1="84" x2="110" y2="84" stroke="#f49ac1" stroke-width="0.9" opacity="0.7"/>
+    <text x="24" y="109" class="sans" font-size="12.2" fill="#4c3e52">FastAPI + OpenCV 实时情绪识别与学情分析</text>
+    <text x="24" y="130" class="sans" font-size="12.0" fill="#7a6980">复古胶片摄影日志 + Supabase 互动足迹地图</text>
 
     <!-- Spec Tags -->
-    <rect x="24.0" y="172" width="58.8" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="53.4" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">FastAPI</text>
-    <rect x="89.8" y="172" width="55.0" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="117.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">OpenCV</text>
-    <rect x="151.8" y="172" width="64.5" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="184.1" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">Supabase</text>
+    <rect x="24.0" y="172" width="58.8" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="53.4" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">FastAPI</text>
+    <rect x="89.8" y="172" width="55.0" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="117.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">OpenCV</text>
+    <rect x="151.8" y="172" width="64.5" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="184.1" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">Supabase</text>
 
     <!-- Right-Side Animated Precision CAD Technical Drawing -->
     <g transform="translate(288, 46)">
       
       <g transform="translate(68, 60)">
-        <circle r="42" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="8 4"/>
-        <circle r="33" stroke="#334155" stroke-width="1.1"/>
+        <circle r="42" stroke="#f49ac1" stroke-width="1" stroke-dasharray="8 4"/>
+        <circle r="33" stroke="#d889b0" stroke-width="1.1"/>
         <!-- Rotating Precision Iris Blades -->
         <g class="iris-rot">
-          <line x1="-18" y1="-26" x2="26" y2="-10" stroke="#2563eb" stroke-width="1.2" opacity="0.8"/>
-          <line x1="26" y1="-10" x2="10" y2="26" stroke="#2563eb" stroke-width="1.2" opacity="0.8"/>
-          <line x1="10" y1="26" x2="-26" y2="10" stroke="#2563eb" stroke-width="1.2" opacity="0.8"/>
-          <line x1="-26" y1="10" x2="-18" y2="-26" stroke="#2563eb" stroke-width="1.2" opacity="0.8"/>
-          <circle r="14" stroke="#60a5fa" stroke-width="1.2" fill="#2563eb" fill-opacity="0.10"/>
+          <line x1="-18" y1="-26" x2="26" y2="-10" stroke="#ec4899" stroke-width="1.2" opacity="0.8"/>
+          <line x1="26" y1="-10" x2="10" y2="26" stroke="#ec4899" stroke-width="1.2" opacity="0.8"/>
+          <line x1="10" y1="26" x2="-26" y2="10" stroke="#ec4899" stroke-width="1.2" opacity="0.8"/>
+          <line x1="-26" y1="10" x2="-18" y2="-26" stroke="#ec4899" stroke-width="1.2" opacity="0.8"/>
+          <circle r="14" stroke="#f9a8d4" stroke-width="1.2" fill="#ec4899" fill-opacity="0.10"/>
         </g>
-        <circle r="3.5" fill="#60a5fa" class="cad-beat"/>
+        <circle r="3.5" fill="#f9a8d4" class="cad-beat"/>
       </g>
       <!-- Geodesic Film Route Bar -->
-      <path d="M22,124 Q48,114 68,124 T114,120" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/>
-      <circle cx="22" cy="124" r="2.6" fill="#334155"/>
-      <circle cx="68" cy="124" r="2.6" fill="#2563eb"/>
-      <circle cx="114" cy="120" r="3.2" fill="#60a5fa" class="cad-beat"/>
-      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#94a3b8">VISION · OPTICS</text>
+      <path d="M22,124 Q48,114 68,124 T114,120" stroke="#ec4899" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/>
+      <circle cx="22" cy="124" r="2.6" fill="#d889b0"/>
+      <circle cx="68" cy="124" r="2.6" fill="#ec4899"/>
+      <circle cx="114" cy="120" r="3.2" fill="#f9a8d4" class="cad-beat"/>
+      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#a494aa">VISION · OPTICS</text>
     
     </g>
   </g>
-  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#e2e8f0" stroke-width="1.1"/>
+  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#f5d0e0" stroke-width="1.1"/>
 </svg>

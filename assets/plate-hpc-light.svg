@@ -3,14 +3,14 @@
     <clipPath id="pl-clip-hpc-light"><rect x="1" y="1" width="440" height="214" rx="12"/></clipPath>
     <linearGradient id="pl-bg-hpc-light" x1="0" y1="0" x2="442" y2="216" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#fff9fc"/>
     </linearGradient>
     <radialGradient id="pl-aura-hpc-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </radialGradient>
     <pattern id="pl-grid-hpc-light" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20,0 L0,0 0,20" stroke="#f1f5f9" stroke-width="0.6" fill="none"/>
+      <path d="M20,0 L0,0 0,20" stroke="#fdf0f6" stroke-width="0.6" fill="none"/>
     </pattern>
   </defs>
   <style><![CDATA[
@@ -18,7 +18,21 @@
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     @keyframes cadBeat { 0%,100%{opacity:0.4;} 50%{opacity:1;} }
+    @keyframes plFallA {
+      0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      14% { opacity: 0.78; }
+      86% { opacity: 0.68; }
+      100% { transform: translate(-68px, 242px) rotate(240deg); opacity: 0; }
+    }
+    @keyframes plFallB {
+      0% { transform: translate(0px, 0px) rotate(20deg); opacity: 0; }
+      14% { opacity: 0.72; }
+      86% { opacity: 0.62; }
+      100% { transform: translate(-84px, 242px) rotate(-220deg); opacity: 0; }
+    }
     .cad-beat { animation: cadBeat 2.8s ease-in-out infinite; }
+    .plhpc-pa { animation: plFallA 11s linear infinite; }
+    .plhpc-pb { animation: plFallB 13s linear infinite; }
     
   ]]></style>
 
@@ -26,58 +40,61 @@
     <rect x="0" y="0" width="442" height="216" fill="url(#pl-bg-hpc-light)"/>
     <!-- Precision CAD Drafting Grid on Right Artwork Bay -->
     <rect x="278" y="0" width="164" height="216" fill="url(#pl-grid-hpc-light)" opacity="0.85"/>
-    <line x1="278" y1="16" x2="278" y2="200" stroke="#eef2f6" stroke-width="1"/>
+    <line x1="278" y1="16" x2="278" y2="200" stroke="#fce7f1" stroke-width="1"/>
     <circle cx="360" cy="114" r="90" fill="url(#pl-aura-hpc-light)"/>
+    <g><g transform="translate(180.0, -16)"><g class="plhpc-pa" style="animation-duration:11.4s;animation-delay:-2.2s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f9a8d4" opacity="0.82" transform="scale(0.72)"/></g></g>
+      <g transform="translate(310.0, -16)"><g class="plhpc-pb" style="animation-duration:13.6s;animation-delay:-7.8s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#fbcfe8" opacity="0.82" transform="scale(0.62)"/></g></g>
+      <g transform="translate(416.0, -16)"><g class="plhpc-pa" style="animation-duration:10.4s;animation-delay:-4.6s;"><path d="M0,-7.2 C4.2,-6.8 6.8,-1.8 4.7,3.6 C3.1,6.8 1.1,7.5 0,5.0 C-1.1,7.5 -3.1,6.8 -4.7,3.6 C-6.8,-1.8 -4.2,-6.8 0,-7.2 Z" fill="#f472b6" opacity="0.82" transform="scale(0.78)"/></g></g></g>
 
     <!-- Top Golden Accent Bar & Corner Registration Marks -->
-    <rect x="24" y="1" width="72" height="2.2" fill="#2563eb"/>
-    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#cbd5e1" stroke-width="1.2" fill="none" opacity="0.72"/>
+    <rect x="24" y="1" width="72" height="2.2" fill="#ec4899"/>
+    <path d="M12.0,19.0 V12.0 H19.0 M423.0,12.0 H430.0 V19.0 M430.0,197.0 V204.0 H423.0 M19.0,204.0 H12.0 V197.0" stroke="#f49ac1" stroke-width="1.2" fill="none" opacity="0.72"/>
 
     <!-- Header Index & Status -->
-    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#2563eb">PLATE II · HPC &amp; MD</text>
-    <rect x="322.6" y="19" width="95.4" height="20" rx="4" fill="#2563eb" fill-opacity="0.12" stroke="#cbd5e1" stroke-width="0.9"/>
-    <text x="370.3" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#2563eb">PYTHON · WSL2</text>
+    <text x="24" y="33" class="mono" font-size="9.6" font-weight="600" letter-spacing="1.4" fill="#ec4899">PLATE II · HPC &amp; MD</text>
+    <rect x="322.6" y="19" width="95.4" height="20" rx="4" fill="#ec4899" fill-opacity="0.12" stroke="#f49ac1" stroke-width="0.9"/>
+    <text x="370.3" y="32.2" text-anchor="middle" class="mono" font-size="9.0" font-weight="700" fill="#ec4899">PYTHON · WSL2</text>
 
     <!-- Editorial Title & Copy -->
-    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#0f172a">分子动力学 &amp; 超算助手</text>
-    <line x1="24" y1="84" x2="110" y2="84" stroke="#cbd5e1" stroke-width="0.9" opacity="0.7"/>
-    <text x="24" y="109" class="sans" font-size="12.2" fill="#334155">CHARMM-GUI → GROMACS 全流程自动化</text>
-    <text x="24" y="130" class="sans" font-size="12.0" fill="#64748b">西电超算 JSUB 图形化一键作业脚本生成</text>
+    <text x="24" y="72" class="sans" font-size="18.0" font-weight="700" fill="#241b26">分子动力学 &amp; 超算助手</text>
+    <line x1="24" y1="84" x2="110" y2="84" stroke="#f49ac1" stroke-width="0.9" opacity="0.7"/>
+    <text x="24" y="109" class="sans" font-size="12.2" fill="#4c3e52">CHARMM-GUI → GROMACS 全流程自动化</text>
+    <text x="24" y="130" class="sans" font-size="12.0" fill="#7a6980">西电超算 JSUB 图形化一键作业脚本生成</text>
 
     <!-- Spec Tags -->
-    <rect x="24.0" y="172" width="53.1" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="50.5" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">Python</text>
-    <rect x="84.1" y="172" width="66.2" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="117.2" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">GROMACS</text>
-    <rect x="157.3" y="172" width="48.0" height="21" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.9"/><text x="181.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">JSUB</text>
+    <rect x="24.0" y="172" width="53.1" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="50.5" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">Python</text>
+    <rect x="84.1" y="172" width="66.2" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="117.2" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">GROMACS</text>
+    <rect x="157.3" y="172" width="48.0" height="21" rx="4" fill="#ffffff" stroke="#f5d0e0" stroke-width="0.9"/><text x="181.3" y="185.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#4c3e52">JSUB</text>
 
     <!-- Right-Side Animated Precision CAD Technical Drawing -->
     <g transform="translate(288, 46)">
       
       <g transform="translate(68, 60)">
-        <ellipse rx="46" ry="17" stroke="#2563eb" stroke-opacity="0.78" stroke-width="1.2" transform="rotate(-24)"/>
-        <ellipse rx="46" ry="17" stroke="#334155" stroke-opacity="0.62" stroke-width="1.1" transform="rotate(34)"/>
-        <ellipse rx="46" ry="17" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.0" transform="rotate(88)"/>
-        <circle r="10" fill="#2563eb" opacity="0.16" class="cad-beat"/>
-        <circle r="4.6" fill="#60a5fa"/>
+        <ellipse rx="46" ry="17" stroke="#ec4899" stroke-opacity="0.78" stroke-width="1.2" transform="rotate(-24)"/>
+        <ellipse rx="46" ry="17" stroke="#d889b0" stroke-opacity="0.62" stroke-width="1.1" transform="rotate(34)"/>
+        <ellipse rx="46" ry="17" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.0" transform="rotate(88)"/>
+        <circle r="10" fill="#ec4899" opacity="0.16" class="cad-beat"/>
+        <circle r="4.6" fill="#f9a8d4"/>
         <g transform="rotate(-24)">
-          <circle r="3.4" fill="#60a5fa">
+          <circle r="3.4" fill="#f9a8d4">
             <animateMotion dur="4.8s" repeatCount="indefinite" path="M-46,0 A46,17 0 1,0 46,0 A46,17 0 1,0 -46,0"/>
           </circle>
         </g>
         <g transform="rotate(34)">
-          <circle r="3.0" fill="#334155">
+          <circle r="3.0" fill="#d889b0">
             <animateMotion dur="5.8s" repeatCount="indefinite" path="M46,0 A46,17 0 1,0 -46,0 A46,17 0 1,0 46,0"/>
           </circle>
         </g>
       </g>
       <!-- Precision Cluster Chassis Readout -->
-      <rect x="20" y="116" width="96" height="18" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
-      <circle cx="31" cy="125" r="2.4" fill="#0d9488" class="cad-beat"/>
-      <circle cx="41" cy="125" r="2.4" fill="#2563eb" class="cad-beat" style="animation-delay:0.6s;"/>
-      <circle cx="51" cy="125" r="2.4" fill="#334155" class="cad-beat" style="animation-delay:1.2s;"/>
-      <text x="108" y="128" text-anchor="end" class="mono" font-size="8.0" fill="#64748b">JSUB · GPU</text>
-      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#94a3b8">MD · HPC PIPELINE</text>
+      <rect x="20" y="116" width="96" height="18" rx="3" fill="#ffffff" stroke="#f49ac1" stroke-width="0.9"/>
+      <circle cx="31" cy="125" r="2.4" fill="#f472b6" class="cad-beat"/>
+      <circle cx="41" cy="125" r="2.4" fill="#ec4899" class="cad-beat" style="animation-delay:0.6s;"/>
+      <circle cx="51" cy="125" r="2.4" fill="#d889b0" class="cad-beat" style="animation-delay:1.2s;"/>
+      <text x="108" y="128" text-anchor="end" class="mono" font-size="8.0" fill="#7a6980">JSUB · GPU</text>
+      <text x="68" y="148" text-anchor="middle" class="mono" font-size="8.2" letter-spacing="1.0" fill="#a494aa">MD · HPC PIPELINE</text>
     
     </g>
   </g>
-  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#e2e8f0" stroke-width="1.1"/>
+  <rect x="1" y="1" width="440" height="214" rx="12" stroke="#f5d0e0" stroke-width="1.1"/>
 </svg>
