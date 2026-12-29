@@ -24,7 +24,7 @@ jobs:
         continue-on-error: true
         run: python scripts/csdn_stats.py
 
-      - name: Build animated Sakura Aurora SVGs & sync blog feed
+      - name: Build minimal handcrafted profile SVGs & sync blog feed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_profile_assets.py

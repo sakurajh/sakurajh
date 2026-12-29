@@ -7,31 +7,26 @@
   "top_langs": [
     {
       "name": "Python",
-      "pct": 25.5,
-      "color": "#38bdf8"
+      "pct": 25.5
     },
     {
       "name": "HTML",
-      "pct": 23.3,
-      "color": "#fb7185"
+      "pct": 23.3
     },
     {
       "name": "TypeScript",
-      "pct": 19.3,
-      "color": "#818cf8"
+      "pct": 19.3
     },
     {
       "name": "JavaScript",
-      "pct": 16.6,
-      "color": "#fbbf24"
+      "pct": 16.6
     },
     {
       "name": "Java",
-      "pct": 5.8,
-      "color": "#fb923c"
+      "pct": 5.8
     }
   ],
-  "contributions_year": 111,
+  "contributions_year": 112,
   "active_days": 13,
   "peak_day_count": 44,
   "current_streak": 1,
@@ -95,7 +90,7 @@
     {
       "month": "2026-12",
       "label": "12月",
-      "count": 14
+      "count": 15
     }
   ],
   "csdn": {

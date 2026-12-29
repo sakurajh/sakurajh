@@ -1,177 +1,100 @@
-<!-- ==================== 电影级夜樱极光动态 Hero ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" width="100%" alt="sakurajh · Night Sakura Horizon" />
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Hi, 我是小赵 (@sakurajh)" />
+</picture>
 
-<!-- ==================== 4 枚可点击动态玻璃导航按钮 ==================== -->
-<p align="center">
-  <a href="https://sakurajh.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portal-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portal-light.svg" /><img src="./assets/btn-portal-dark.svg" width="24%" alt="项目门户 sakurajh.xyz" /></picture></a>
-  <a href="https://www.sakura.work.gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg" /><img src="./assets/btn-blog-dark.svg" width="24%" alt="实战博客 sakura.work.gd" /></picture></a>
-  <a href="https://blog.csdn.net/Sakura_j_h_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-csdn-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-csdn-light.svg" /><img src="./assets/btn-csdn-dark.svg" width="24%" alt="CSDN Sakura_j_h_" /></picture></a>
-  <a href="mailto:1853525104@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-dark.svg" width="24%" alt="邮箱 1853525104@qq.com" /></picture></a>
-</p>
-
-<!-- ==================== 流光樱花分割线 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="divider" />
-  </picture>
-</div>
-
-<!-- ==================== 2×2 动态插画 Bento 精选项目墙 ==================== -->
-<p align="center">
-  <a href="https://github.com/sakurajh/robot-arm-structure-workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-robotics-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-robotics-light.svg" /><img src="./assets/card-robotics-dark.svg" width="48.8%" alt="六轴机械臂 3D 工作台与数字孪生" /></picture></a>
-  <a href="https://github.com/sakurajh/md-workflow-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hpc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-hpc-light.svg" /><img src="./assets/card-hpc-dark.svg" width="48.8%" alt="分子动力学管线与西电超算助手" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sakurajh/hollow-manor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-creative3d-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-creative3d-light.svg" /><img src="./assets/card-creative3d-dark.svg" width="48.8%" alt="Hollow Manor 程序化古宅与小申 3D 桌宠" /></picture></a>
-  <a href="https://github.com/sakurajh/python-emotion-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fullstack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fullstack-light.svg" /><img src="./assets/card-fullstack-dark.svg" width="48.8%" alt="情绪识别智慧教学与复古胶片旅记" /></picture></a>
-</p>
-
-<p align="center">
-  <sub>
-    <b>在线体验：</b>
-    <a href="https://www.sakura.work.gd/robot-arm-structure-workbench/">六轴机械臂 3D ↗</a> ·
-    <a href="https://www.sakura.work.gd/aero-6x-digital-twin/">AERO-6X 数字孪生 ↗</a> ·
-    <a href="https://travel-journal-lovat.vercel.app">胶片旅行日志 ↗</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
-    <b>更多精选：</b>
-    <a href="https://github.com/sakurajh/gpu-switch-helper">GPU 切换助手</a> ·
-    <a href="https://github.com/sakurajh/xiaoshen-pet">小申 3D 桌宠</a> ·
-    <a href="https://github.com/sakurajh/easyeda-pcb-workflow">EasyEDA PCB</a> ·
-    <a href="https://github.com/sakurajh/Wechat_Project">WeChat 鸿蒙</a> ·
-    <a href="https://github.com/sakurajh/Youtube_HarmonyOS">YouTube 鸿蒙</a>
-  </sub>
-</p>
-
-<!-- ==================== 流光樱花分割线 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="divider" />
-  </picture>
-</div>
-
-<!-- ==================== 双站生态与自动同步博客杂志卡 ==================== -->
-<div align="center">
-  <a href="https://www.sakura.work.gd/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-blog-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-blog-light.svg" />
-      <img src="./assets/card-blog-dark.svg" width="100%" alt="双站生态与最新实战博客" />
-    </picture>
-  </a>
-</div>
-
-<details>
-<summary><sub>📖 展开直达最新 4 篇实战技术文章链接（由 GitHub Actions 每日同步 RSS）</sub></summary>
 <p>
-  <!-- BLOG-POSTS:START -->
-  <sub><code>2026-12-17</code> · <a href="https://www.sakura.work.gd/2026/12/17/skills-over-mcp-fastapi-server.html"><b>Skills over MCP 实战：给 MCP Server 加载 SKILL.md</b></a></sub><br/>
-  <sub><code>2026-12-15</code> · <a href="https://www.sakura.work.gd/2026/12/15/cve-2026-59414-actuator-trailing-slash-auth-bypass.html"><b>CVE-2026-59414 排查：Actuator 路径多一个末尾斜杠导致授权绕过</b></a></sub><br/>
-  <sub><code>2026-12-14</code> · <a href="https://www.sakura.work.gd/2026/12/14/gd32h727-vibration-node-tcm-tradeoff.html"><b>GD32H727 发布后，振动节点还要不要上 STM32H7：TCM 与量产取舍</b></a></sub><br/>
-  <sub><code>2026-12-13</code> · <a href="https://www.sakura.work.gd/2026/12/13/vite-cve-2026-140097-dev-server-hardening.html"><b>Vite 开发服务器 RCE 漏洞 CVE-2026-140097 加固实录</b></a></sub><br/>
-  <!-- BLOG-POSTS:END -->
+  <a href="https://sakurajh.xyz/"><b>项目门户</b> <code>sakurajh.xyz</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.sakura.work.gd/"><b>技术博客</b> <code>sakura.work.gd</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://blog.csdn.net/Sakura_j_h_"><b>CSDN</b> <code>Sakura_j_h_</code></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:1853525104@qq.com"><b>邮箱</b> <code>1853525104@qq.com</code></a>
 </p>
-</details>
 
-<br/>
+目前在西安，一边写点科研自动化和 3D 可视化小东西，一边在博客里记下踩过的坑。碰到什么顺手就做什么，欢迎逛逛下面的项目和笔记。
 
-<!-- ==================== 双轨无限流动技术栈 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" width="100%" alt="Tech Arsenal Infinite Marquee" />
-  </picture>
-</div>
+### 最近折腾的项目
 
-<br/>
+**3D 与交互**
 
-<!-- ==================== 全息环形仪表盘 · 实时数据驾驶舱 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-    <img src="./assets/telemetry-dark.svg" width="100%" alt="Mission Telemetry Dashboard" />
-  </picture>
-</div>
+- [**六轴机械臂结构工作台**](https://github.com/sakurajh/robot-arm-structure-workbench) — 单文件离线 Three.js 演示，支持爆炸图、透明外壳与 X/Y/Z 剖面 · [在线体验 ↗](https://www.sakura.work.gd/robot-arm-structure-workbench/)
+- [**AERO-6X 数字孪生**](https://github.com/sakurajh/aero-6x-digital-twin) — 六轴机械臂实时关节驱动与分层可视化 · [在线体验 ↗](https://www.sakura.work.gd/aero-6x-digital-twin/)
+- [**Hollow Manor**](https://github.com/sakurajh/hollow-manor) — 每个随机种子生成一座不同的 3D 古宅，支持第一人称漫游
+- [**小申桌宠**](https://github.com/sakurajh/xiaoshen-pet) — Electron + Three.js 做的 3D 卡通桌面小宠物
 
-<!-- ==================== 流光樱花分割线 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="divider" />
-  </picture>
-</div>
+**科研与效率工具**
 
-<!-- ==================== 夜樱霓虹贪吃蛇动画 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Sakura Contribution Snake" />
-  </picture>
-</div>
+- [**MD Workflow Manager**](https://github.com/sakurajh/md-workflow-manager) — CHARMM-GUI → GROMACS 分子动力学流程自动化，界面跑在 Windows、计算跑在 WSL2
+- [**GPU 切换助手**](https://github.com/sakurajh/gpu-switch-helper) — 给西电超算写的图形化 JSUB 作业提交小工具，选好节点一键生成脚本
+- [**EasyEDA Pro PCB 工作流**](https://github.com/sakurajh/easyeda-pcb-workflow) — 嘉立创 EDA 快速画板流程与实操避坑记录
 
-<!-- ==================== 3D 动态贡献星图 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Animated Contribution Skyline" />
-  </picture>
-</div>
+**全栈与跨端**
 
-<!-- ==================== 可折叠：连续提交与硬件/课程归档 ==================== -->
+- [**旅行摄影日志**](https://github.com/sakurajh/travel-journal) — 复古胶片风格的旅行摄影相册与互动地图（Supabase + Vercel） · [在线看看 ↗](https://travel-journal-lovat.vercel.app)
+- [**情绪识别教学系统**](https://github.com/sakurajh/python-emotion-system) — FastAPI + OpenCV 实时情绪识别、试卷 OCR 导入与在线考试
+- [**WeChat 鸿蒙版**](https://github.com/sakurajh/Wechat_Project) / [**YouTube 鸿蒙版**](https://github.com/sakurajh/Youtube_HarmonyOS) — HarmonyOS ArkTS 客户端练手项目
+
+### 最近写的笔记
+
+2017 年起陆续写了 109+ 篇嵌入式、后端和安全排查踩坑记录，最新几篇每天自动从博客同步过来：
+
+<!-- BLOG-POSTS:START -->
+- `2026-12-17` — [Skills over MCP 实战：给 MCP Server 加载 SKILL.md](https://www.sakura.work.gd/2026/12/17/skills-over-mcp-fastapi-server.html)
+- `2026-12-15` — [CVE-2026-59414 排查：Actuator 路径多一个末尾斜杠导致授权绕过](https://www.sakura.work.gd/2026/12/15/cve-2026-59414-actuator-trailing-slash-auth-bypass.html)
+- `2026-12-14` — [GD32H727 发布后，振动节点还要不要上 STM32H7：TCM 与量产取舍](https://www.sakura.work.gd/2026/12/14/gd32h727-vibration-node-tcm-tradeoff.html)
+- `2026-12-13` — [Vite 开发服务器 RCE 漏洞 CVE-2026-140097 加固实录](https://www.sakura.work.gd/2026/12/13/vite-cve-2026-140097-dev-server-hardening.html)
+<!-- BLOG-POSTS:END -->
+
+<sub>去博客看全部文章 → [sakura.work.gd](https://www.sakura.work.gd/)</sub>
+
+### 概览与动态
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img src="./assets/stats-dark.svg" width="100%" alt="GitHub 与博客数据概览" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/output/github-contribution-grid-snake-dark.svg" width="100%" alt="贡献图贪吃蛇" />
+</picture>
+
 <details>
-<summary><sub>🗂️ 展开查看更多：连续提交 Streak · 嵌入式硬件 · 全栈学习仓库归档</sub></summary>
+<summary><sub>展开看看：3D 贡献图 &amp; 早期硬件与课程仓库</sub></summary>
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sakurajh&hide_border=true&locale=zh_Hans&card_width=560&background=0D1117&ring=FF7EB6&fire=FF7EB6&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=FF7EB6&sideLabels=94A3B8&dates=64748B&stroke=273252" alt="GitHub Streak" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D 贡献图" />
+</picture>
 
-<p align="center">
+<p>
   <sub>
-    <b>嵌入式 &amp; 视觉：</b>
+    <b>硬件与视觉：</b>
     <a href="https://github.com/sakurajh/Stm32">STM32 实验</a> ·
     <a href="https://github.com/sakurajh/single-chip-microcomputer">51 单片机</a> ·
-    <a href="https://github.com/sakurajh/Openmv-Project">OpenMV</a> ·
-    <a href="https://github.com/sakurajh/easyeda-pcb-workflow">EasyEDA PCB</a>
-    <br/>
-    <b>全栈 &amp; 基础沉淀：</b>
+    <a href="https://github.com/sakurajh/Openmv-Project">OpenMV</a>
+    &nbsp;|&nbsp;
+    <b>基础与课程：</b>
     <a href="https://github.com/sakurajh/Java-Web">JavaWeb</a> ·
     <a href="https://github.com/sakurajh/MySql">MySQL</a> ·
     <a href="https://github.com/sakurajh/java">Java</a> ·
     <a href="https://github.com/sakurajh/html">HTML/CSS</a> ·
-    <a href="https://github.com/sakurajh/BookShop">C# 书店系统</a>
+    <a href="https://github.com/sakurajh/BookShop">C# 书店</a>
   </sub>
 </p>
 
 </details>
 
-<br/>
-
-<!-- ==================== 夜樱极光海浪页脚 ==================== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img src="./assets/footer-dark.svg" width="100%" alt="Night Sakura Horizon Footer" />
-  </picture>
-</div>
-
-<p align="center">
-  <img src="https://hits.sh/github.com/sakurajh.svg?style=flat-square&label=Profile%20Views&color=ff7eb6&labelColor=0d1117" alt="Profile Views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="footer" />
+</picture>
