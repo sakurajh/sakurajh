@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import math
 import os
@@ -1205,6 +1206,21 @@ def sync_readme_blog_posts(posts: List[Dict[str, str]]) -> None:
         print("[ok] Updated README blog posts block")
 
 
+def sync_readme_asset_versions(asset_hash: str) -> None:
+    """Append ?v=<hash> cache-buster to local ./assets/*.svg links so GitHub CDN updates instantly."""
+    if not README_PATH.exists():
+        return
+    text = README_PATH.read_text(encoding="utf-8")
+    new_text = re.sub(
+        r"(\./assets/[a-zA-Z0-9_-]+\.svg)(?:\?v=[a-zA-Z0-9]+)?",
+        rf"\1?v={asset_hash}",
+        text,
+    )
+    if new_text != text:
+        README_PATH.write_text(new_text, encoding="utf-8")
+        print(f"[ok] Updated README SVG cache-buster to ?v={asset_hash}")
+
+
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -1232,11 +1248,16 @@ def main() -> None:
         outputs[f"divider-{mode}.svg"] = build_divider_svg(mode)
         outputs[f"footer-{mode}.svg"] = build_footer_svg(mode)
 
-    for filename, svg_content in outputs.items():
+    hasher = hashlib.sha256()
+    for filename in sorted(outputs.keys()):
+        svg_content = outputs[filename]
         (ASSETS_DIR / filename).write_text(svg_content, encoding="utf-8")
+        hasher.update(svg_content.encode("utf-8"))
+    asset_hash = hasher.hexdigest()[:8]
 
     sync_readme_blog_posts(posts)
-    print(f"[ok] Generated {len(outputs)} Obsidian & Gold prestige SVGs in {ASSETS_DIR}")
+    sync_readme_asset_versions(asset_hash)
+    print(f"[ok] Generated {len(outputs)} minimalist titanium & glacier SVGs in {ASSETS_DIR} (v={asset_hash})")
     print(
         f"[ok] Stats: repos={data.get('public_repos')}, stars={data.get('stars')}, "
         f"contribs_year={data.get('contributions_year')}, csdn_views={csdn.get('views')}, "
