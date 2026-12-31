@@ -1,38 +1,38 @@
 {
-  "public_repos": 24,
+  "public_repos": 25,
   "followers": 1,
   "following": 1,
-  "stars": 16,
+  "stars": 17,
   "forks": 1,
   "top_langs": [
     {
       "name": "Python",
-      "pct": 25.5,
+      "pct": 24.2,
       "color": "#38bdf8"
     },
     {
-      "name": "HTML",
-      "pct": 23.3,
-      "color": "#ff7eb6"
-    },
-    {
       "name": "TypeScript",
-      "pct": 19.3,
+      "pct": 23.3,
       "color": "#818cf8"
     },
     {
+      "name": "HTML",
+      "pct": 22.1,
+      "color": "#ff7eb6"
+    },
+    {
       "name": "JavaScript",
-      "pct": 16.6,
+      "pct": 15.7,
       "color": "#fbbf24"
     },
     {
       "name": "Java",
-      "pct": 5.8,
+      "pct": 5.5,
       "color": "#fb923c"
     }
   ],
-  "contributions_year": 120,
-  "active_days": 13,
+  "contributions_year": 138,
+  "active_days": 14,
   "peak_day_count": 44,
   "current_streak": 1,
   "longest_streak_year": 3,
@@ -95,11 +95,11 @@
     {
       "month": "2026-12",
       "label": "12月",
-      "count": 23
+      "count": 41
     }
   ],
   "csdn": {
-    "views": 55699,
+    "views": 55736,
     "original": 100,
     "fans": 409,
     "following": 123,
@@ -128,5 +128,5 @@
       "date": "2026-12-13"
     }
   ],
-  "updated_date": "2026-12-30"
+  "updated_date": "2026-12-31"
 }

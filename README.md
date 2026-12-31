@@ -1,38 +1,38 @@
 <!-- ==================== 电影级夜樱极光动态 Hero ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-dark.svg?v=59599fe3" width="100%" alt="sakurajh · Night Sakura Horizon" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/hero-dark.svg?v=99630c7c" width="100%" alt="sakurajh · Night Sakura Horizon" />
   </picture>
 </div>
 
 <!-- ==================== 4 枚可点击动态玻璃导航按钮 ==================== -->
 <p align="center">
-  <a href="https://sakurajh.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-dark.svg?v=59599fe3" width="24%" alt="项目门户 sakurajh.xyz" /></picture></a>
-  <a href="https://www.sakura.work.gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-dark.svg?v=59599fe3" width="24%" alt="实战博客 sakura.work.gd" /></picture></a>
-  <a href="https://blog.csdn.net/Sakura_j_h_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-dark.svg?v=59599fe3" width="24%" alt="CSDN Sakura_j_h_" /></picture></a>
-  <a href="mailto:1853525104@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-dark.svg?v=59599fe3" width="24%" alt="邮箱 1853525104@qq.com" /></picture></a>
+  <a href="https://sakurajh.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-portal-dark.svg?v=99630c7c" width="24%" alt="项目门户 sakurajh.xyz" /></picture></a>
+  <a href="https://www.sakura.work.gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-blog-dark.svg?v=99630c7c" width="24%" alt="实战博客 sakura.work.gd" /></picture></a>
+  <a href="https://blog.csdn.net/Sakura_j_h_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-csdn-dark.svg?v=99630c7c" width="24%" alt="CSDN Sakura_j_h_" /></picture></a>
+  <a href="mailto:1853525104@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/btn-email-dark.svg?v=99630c7c" width="24%" alt="邮箱 1853525104@qq.com" /></picture></a>
 </p>
 
 <!-- ==================== 流光樱花分割线 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" width="100%" alt="divider" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" width="100%" alt="divider" />
   </picture>
 </div>
 
 <!-- ==================== 2×2 动态插画 Bento 精选项目墙 ==================== -->
 <p align="center">
-  <a href="https://github.com/sakurajh/robot-arm-structure-workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-dark.svg?v=59599fe3" width="48.8%" alt="六轴机械臂 3D 工作台与数字孪生" /></picture></a>
-  <a href="https://github.com/sakurajh/md-workflow-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-dark.svg?v=59599fe3" width="48.8%" alt="分子动力学管线与西电超算助手" /></picture></a>
+  <a href="https://github.com/sakurajh/robot-arm-structure-workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-robotics-dark.svg?v=99630c7c" width="48.8%" alt="六轴机械臂 3D 工作台与数字孪生" /></picture></a>
+  <a href="https://github.com/sakurajh/md-workflow-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-hpc-dark.svg?v=99630c7c" width="48.8%" alt="分子动力学管线与西电超算助手" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sakurajh/hollow-manor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-dark.svg?v=59599fe3" width="48.8%" alt="Hollow Manor 程序化古宅与小申 3D 桌宠" /></picture></a>
-  <a href="https://github.com/sakurajh/python-emotion-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-dark.svg?v=59599fe3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-light.svg?v=59599fe3" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-dark.svg?v=59599fe3" width="48.8%" alt="情绪识别智慧教学与复古胶片旅记" /></picture></a>
+  <a href="https://github.com/sakurajh/hollow-manor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-creative3d-dark.svg?v=99630c7c" width="48.8%" alt="Hollow Manor 程序化古宅与小申 3D 桌宠" /></picture></a>
+  <a href="https://github.com/sakurajh/python-emotion-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-dark.svg?v=99630c7c" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-light.svg?v=99630c7c" /><img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-fullstack-dark.svg?v=99630c7c" width="48.8%" alt="情绪识别智慧教学与复古胶片旅记" /></picture></a>
 </p>
 
 <p align="center">
@@ -54,9 +54,9 @@
 <!-- ==================== 流光樱花分割线 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" width="100%" alt="divider" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" width="100%" alt="divider" />
   </picture>
 </div>
 
@@ -64,9 +64,9 @@
 <div align="center">
   <a href="https://www.sakura.work.gd/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-dark.svg?v=59599fe3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-light.svg?v=59599fe3" />
-      <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-dark.svg?v=59599fe3" width="100%" alt="双站生态与最新实战博客" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-dark.svg?v=99630c7c" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-light.svg?v=99630c7c" />
+      <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/card-blog-dark.svg?v=99630c7c" width="100%" alt="双站生态与最新实战博客" />
     </picture>
   </a>
 </div>
@@ -88,9 +88,9 @@
 <!-- ==================== 双轨无限流动技术栈 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-dark.svg?v=59599fe3" width="100%" alt="Tech Arsenal Infinite Marquee" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/stack-dark.svg?v=99630c7c" width="100%" alt="Tech Arsenal Infinite Marquee" />
   </picture>
 </div>
 
@@ -99,18 +99,18 @@
 <!-- ==================== 全息环形仪表盘 · 实时数据驾驶舱 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-dark.svg?v=59599fe3" width="100%" alt="Mission Telemetry Dashboard" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/telemetry-dark.svg?v=99630c7c" width="100%" alt="Mission Telemetry Dashboard" />
   </picture>
 </div>
 
 <!-- ==================== 流光樱花分割线 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=59599fe3" width="100%" alt="divider" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/divider-dark.svg?v=99630c7c" width="100%" alt="divider" />
   </picture>
 </div>
 
@@ -166,9 +166,9 @@
 <!-- ==================== 夜樱极光海浪页脚 ==================== -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-dark.svg?v=59599fe3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-light.svg?v=59599fe3" />
-    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-dark.svg?v=59599fe3" width="100%" alt="Night Sakura Horizon Footer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-dark.svg?v=99630c7c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-light.svg?v=99630c7c" />
+    <img src="https://raw.githubusercontent.com/sakurajh/sakurajh/main/assets/footer-dark.svg?v=99630c7c" width="100%" alt="Night Sakura Horizon Footer" />
   </picture>
 </div>
 

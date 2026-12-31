@@ -335,7 +335,7 @@
 
     <!-- Bottom Horizon Telemetry Stamp -->
     <text x="38" y="344" class="mono" font-size="10.2" letter-spacing="0.8" fill="#64748b">34.26°N 108.95°E  ·  EXPLORE · BUILD · SHIP</text>
-    <text x="862" y="344" text-anchor="end" class="mono" font-size="10.2" letter-spacing="0.8" fill="#64748b">24 REPOS  ·  ★ 16  ·  CSDN 55.7k+</text>
+    <text x="862" y="344" text-anchor="end" class="mono" font-size="10.2" letter-spacing="0.8" fill="#64748b">25 REPOS  ·  ★ 17  ·  CSDN 55.7k+</text>
   </g>
 
   <!-- Crisp Static Frame + Animated Travelling Neon Highlight -->
