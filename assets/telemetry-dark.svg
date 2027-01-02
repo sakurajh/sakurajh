@@ -37,7 +37,7 @@
   <circle cx="28" cy="27" r="4" fill="#34d399" class="kpi-dot"/>
   <text x="40" y="31" class="mono" font-size="11.2" font-weight="700" letter-spacing="0.9" fill="#f8fafc">MISSION TELEMETRY</text>
   <text x="190" y="31" class="sans" font-size="11.8" fill="#94a3b8">多平台实时开发与创作数据驾驶舱</text>
-  <text x="876" y="31" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">SYNCED · 2027-01-01 UTC+8</text>
+  <text x="876" y="31" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">SYNCED · 2027-01-02 UTC+8</text>
 
   <!-- Unified Sleek Top Metric Ribbon -->
   <rect x="24" y="48" width="852" height="78" rx="14" fill="#0e1323" stroke="#273252" stroke-width="1"/>
